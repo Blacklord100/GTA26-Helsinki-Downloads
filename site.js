@@ -15,7 +15,9 @@ const strings = {
     capture: "In-game capture", notes: "Release notes", noNotes: "No notes for this release.",
     about: "About", credits: "Data & credits", close: "Close",
     independent: "GTA26-Helsinki is an independent game set in Helsinki. It is unaffiliated with Rockstar Games, Take-Two, or the venues and operators depicted in the game.",
-    extract: "On your Mac, open the ZIP and keep the extracted files together in one folder.",
+    extract: "Open the ZIP and move GTA26-Helsinki.app to Applications.",
+    patch: "Update", installer: "Mac download", fromZip: "from this ZIP",
+    apply: "Play solo to download it. Relaunch the game to apply the update. Press F8 to check your version.",
     mac: "Requires macOS 13 or later on Apple silicon or Intel. Open GTA26-Helsinki.app. The first launch can take a while as the game prepares its graphics.",
     developer: "This prerelease has a Developer ID signature.",
     local: "This prerelease has a local ad hoc signature.",
@@ -45,7 +47,9 @@ const strings = {
     capture: "Kuva pelistä", notes: "Julkaisutiedot", noNotes: "Tästä versiosta ei ole julkaisutietoja.",
     about: "Tietoa pelistä", credits: "Aineistot ja tekijät", close: "Sulje",
     independent: "GTA26-Helsinki on itsenäinen Helsinkiin sijoittuva peli. Se ei ole sidoksissa Rockstar Gamesiin, Take-Two’hun tai pelissä kuvattuihin kohteisiin ja niiden toimijoihin.",
-    extract: "Avaa ZIP-paketti Macilla. Säilytä kaikki puretut tiedostot samassa kansiossa.",
+    extract: "Avaa ZIP-paketti ja siirrä GTA26-Helsinki.app Ohjelmat-kansioon.",
+    patch: "Päivitys", installer: "Mac-lataus", fromZip: "tästä ZIP-versiosta",
+    apply: "Pelaa yksinpeliä, niin päivitys latautuu. Se tulee käyttöön, kun käynnistät pelin uudelleen. Tarkista versio F8-näppäimellä.",
     mac: "Vaatii macOS 13:n tai uudemman sekä Apple silicon- tai Intel-suorittimen. Avaa GTA26-Helsinki.app. Grafiikan valmistelu voi kestää hetken ensimmäisellä käynnistyskerralla.",
     developer: "Tällä ennakkoversiolla on Developer ID -allekirjoitus.",
     local: "Tässä ennakkoversiossa on paikallinen ad hoc -allekirjoitus.",
@@ -80,12 +84,31 @@ function notes(value) {
   return Array.isArray(value) ? value.filter(n => typeof n === "string" && n.trim()).slice(0, 12) : [];
 }
 
+function releaseDay(value) {
+  const day = typeof value === "string" ? value.split("T")[0] : "";
+  const date = /^\d{4}-\d\d-\d\d$/.test(day) ? new Date(day + "T12:00:00Z") : null;
+  return date && Number.isFinite(date.getTime()) && date.toISOString().startsWith(day) ? date : null;
+}
+
+// Updates are optional display information, never a second download URL.
+// Older manifests, stale data and malformed notes keep the original ZIP usable.
+function nextBuild(patch, base) {
+  const valid = /^1\.1\.[1-9]\d{0,8}$/;
+  if (!patch || !valid.test(base) || typeof patch.version !== "string" || !valid.test(patch.version) ||
+      patch.from !== base || Number(patch.version.slice(4)) <= Number(base.slice(4)) ||
+      !Number.isSafeInteger(patch.bytes) || patch.bytes <= 0) return null;
+  const date = releaseDay(patch.released);
+  const items = {en: notes(patch.notes), fi: notes(patch.notesFi)};
+  if (!date || !items.en.length || !items.fi.length) return null;
+  return {version: patch.version, bytes: patch.bytes, date, notes: items};
+}
+
 function parse(manifest) {
   if (manifest?.title !== "GTA26-Helsinki" || !Array.isArray(manifest.downloads) ||
       typeof manifest.version !== "string" || !/^\d{1,5}\.\d{1,5}\.\d{1,10}(?:-[a-zA-Z0-9.-]{1,30})?$/.test(manifest.version)) {
     throw new Error("Invalid release");
   }
-  const {version, revision, released, macOSSigned, macOSNotarized} = manifest;
+  const {version, released, macOSSigned, macOSNotarized} = manifest;
   const url = github + "v" + version + "/" + archive;
   const mac = manifest.downloads.filter(item => item?.platform === "macos");
   const file = mac[0];
@@ -94,12 +117,12 @@ function parse(manifest) {
       typeof file.sha256 !== "string" || !/^[0-9a-f]{64}$/i.test(file.sha256)))) {
     throw new Error("Invalid macOS archive");
   }
-  const day = typeof released === "string" ? released.split("T")[0] : "";
-  const date = /^\d{4}-\d\d-\d\d$/.test(day) ? new Date(day + "T12:00:00Z") : null;
+  const proposed = file && macOSSigned === true ? nextBuild(manifest.patch, version) : null;
+  const baseDay = releaseDay(released);
+  const patch = proposed && baseDay && proposed.date >= baseDay ? proposed : null;
   return {
     file, version,
-    revision: typeof revision === "string" && /^[a-f0-9]{6,64}$/i.test(revision) ? revision.slice(0, 10) : "",
-    date: date && Number.isFinite(date.getTime()) && date.toISOString().startsWith(day) ? date : null,
+    patch, date: patch?.date || baseDay,
     notes: { en: notes(manifest.notes), fi: notes(manifest.notesFi) },
     macSigned: macOSSigned === true, notarized: macOSNotarized === true && macOSSigned === true
   };
@@ -139,6 +162,9 @@ function render() {
   link.removeAttribute("href");
   link.removeAttribute("download");
   notesButton.disabled = !release;
+  const caption = release?.patch ? text.patch + " " + release.patch.version : text.notes;
+  notesButton.textContent = caption;
+  notesButton.setAttribute("aria-label", release?.patch ? caption + " · " + text.notes : caption);
   const date = $("time");
   date.textContent = "";
   date.removeAttribute("datetime");
@@ -189,6 +215,18 @@ function append(parent, tag, value) {
   return element;
 }
 
+function patchInfo(content, includeChanges) {
+  const patch = release?.patch;
+  if (!patch) return;
+  append(content, "h3", text.patch + " " + patch.version);
+  append(content, "p", [size(patch.bytes), text.fromZip, "·", $("time").textContent].join(" "));
+  if (includeChanges) {
+    const list = append(content, "ul");
+    patch.notes[lang].forEach(line => append(list, "li", line));
+    append(content, "p", text.apply);
+  }
+}
+
 function panel(which) {
   dialog.dataset.active = which;
   const content = $("#content");
@@ -201,7 +239,8 @@ function panel(which) {
       append(content, "p", [release.macSigned ? text.developer : text.local,
         release.notarized ? text.approved : text.unapproved].join(" "));
     }
-    append(content, "h3", text.updates);
+    if (release?.patch) patchInfo(content, false);
+    else append(content, "h3", text.updates);
     append(content, "p", text.patches);
   } else if (which === "together") {
     const list = append(content, "ol");
@@ -210,7 +249,12 @@ function panel(which) {
     append(content, "h3", text.voice);
     append(content, "p", text.microphone);
   } else if (which === "notes" && release) {
-    append(content, "p", ["v" + release.version, $("time").textContent, release.revision].filter(Boolean).join("   ·   "));
+    if (release.patch) {
+      patchInfo(content, true);
+      append(content, "h3", text.installer + " " + release.version);
+    } else {
+      append(content, "p", ["v" + release.version, $("time").textContent].filter(Boolean).join("   ·   "));
+    }
     const lines = release.notes[lang].length ? release.notes[lang] : release.notes.en;
     if (lines.length) {
       const list = append(content, "ul");

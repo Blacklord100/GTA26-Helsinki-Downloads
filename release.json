@@ -1,29 +1,29 @@
 {
   "title": "GTA26-Helsinki",
-  "version": "1.1.215",
-  "revision": "465f35846cd92515f618b94dfba06548bd88cbbe",
+  "version": "1.1.263",
+  "revision": "b21e2cd89ac9076a15aa847f0b7ffb8ff4b7bcc4",
   "released": "2026-12-19",
   "notes": [
-    "The Mac installer includes 1.1.215. The game checks for signed patches during solo play. Launch again to apply them. F8 shows the current build.",
-    "Update to 1.1.255 or later and press ? or F1 for the full control guide. Solo play pauses while you read. Rooms stay connected.",
-    "Use the same build on all Macs. Open the room menu with I and share the six-digit code privately. Hold Q for nearby voice chat.",
-    "Since 1.1.223 you can ride together. Press F beside a stopped car to get in or out and C to switch views.",
-    "Talk to residents to hear the new voices. F7 switches to subtitles only.",
-    "In 1.1.227 cars can leave the road, fall into water and dent surfaces. Use V to recover on a nearby road.",
-    "Space jumps on foot, including on the metro. At a stopped tram, press R to board or F to take the driver’s seat. Shift + F chooses the tram beside a car.",
-    "On a city street, 1 selects fists, 2 and 3 equip pistols. Aim with K or the right mouse button, fire with J or a left click, and reload with R.",
-    "Press Y to talk with passersby around Kamppi and Forum. Press Y again to continue or pin a recommendation on the map."
+    "Press ? or F1 for the in-game controls. Solo play pauses while you read. Your room stays connected in multiplayer.",
+    "Cars can push a queue forward. When a crash sends another car into a bench, a pedestrian or a shop window, that impact travels down the line.",
+    "Use the same game version on every Mac. Press I to start or join a room with a six-digit code. Friends appear on the minimap.",
+    "To share your voice, enable push-to-talk and test your microphone in the room menu. Hold Q within 25 metres of another player.",
+    "Jump with Space. Ride a bike with Z. Press F beside a stopped car to drive or ride together. Press V to recover near a road.",
+    "Block line 9 and press R at an open door to board. F takes the cab. Shift + F chooses the tram when a car is close.",
+    "On city streets, press 1 for fists, 2 or 3 for pistols. Aim with K, fire with J and reload with R.",
+    "Press Y to talk with passersby. F7 switches between voices and subtitles only.",
+    "Signed patches download during solo play. Launch again to apply them. F8 shows the current version."
   ],
   "notesFi": [
-    "Mac-asennuspaketin versio on 1.1.215. Allekirjoitetut päivitykset latautuvat yksinpelissä. Käynnistä peli uudelleen, niin ne tulevat käyttöön. F8 näyttää pelin version.",
-    "Päivitä vähintään versioon 1.1.255. Avaa ohjeet kysymysmerkillä tai F1-näppäimellä. Yksinpeli pysähtyy lukemisen ajaksi. Yhteys pelihuoneeseen säilyy.",
-    "Käyttäkää samaa versiota kaikilla Maceilla. Avaa huonevalikko I-näppäimellä ja jaa kuusinumeroinen koodi yksityisesti. Puhu lähellä oleville pelaajille pitämällä Q pohjassa.",
-    "Versiosta 1.1.223 lähtien voitte matkustaa yhdessä. Nouse pysähtyneeseen autoon tai poistu kyydistä F-näppäimellä. C vaihtaa kuvakulmaa.",
-    "Juttele kaupunkilaisten kanssa ja kuuntele uusia puheääniä. F7 vaihtaa pelkkään tekstitykseen.",
-    "Versiossa 1.1.227 auto voi suistua tieltä, pudota veteen ja jättää jälkiä törmäyksissä. V palauttaa auton läheiselle tielle.",
-    "Välilyönnillä hyppäät myös metrossa. Nouse pysähtyneeseen ratikkaan R-näppäimellä tai siirry kuljettajan paikalle F-näppäimellä. Auton vieressä valitse ratikka painamalla Vaihto + F.",
-    "Kaupungilla 1 vaihtaa nyrkkeihin, 2 ja 3 valitsevat pistoolin. Tähtää K-näppäimellä tai hiiren oikealla painikkeella. Ammu J-näppäimellä tai hiiren vasemmalla painikkeella. R lataa aseen.",
-    "Puhuttele vastaantulijoita Kampin ja Forumin ympäristössä Y-näppäimellä. Paina Y uudelleen, niin voit jatkaa keskustelua tai merkitä suosituksen kartalle."
+    "Avaa peliohjeet kysymysmerkillä tai F1-näppäimellä. Yksinpeli pysähtyy lukemisen ajaksi. Moninpelissä yhteys huoneeseen säilyy.",
+    "Autolla voi työntää jonoa eteenpäin. Törmäyksessä liikkeelle sysätty auto voi osua penkkiin, jalankulkijaan tai näyteikkunaan.",
+    "Käyttäkää samaa peliversiota kaikilla Maceilla. Avaa huonevalikko I-näppäimellä. Liittymiseen tarvitaan kuusinumeroinen koodi. Kaverit näkyvät pienoiskartalla.",
+    "Ota puhe käyttöön ja testaa mikrofoni huonevalikossa. Pidä Q pohjassa puhuaksesi enintään 25 metrin päässä oleville pelaajille.",
+    "Hyppää välilyönnillä. Nouse pyörän selkään Z-näppäimellä. Pysähtyneen auton vieressä F vie rattiin tai kyytiin. V palauttaa auton läheiselle tielle.",
+    "Pysäytä ysin ratikka ja nouse kyytiin avoimesta ovesta painamalla R. F vie ohjaamoon. Jos vieressä on auto, valitse ratikka painamalla Vaihto + F.",
+    "Kaupungilla 1 vaihtaa nyrkkeihin, 2 ja 3 valitsevat pistoolin. Tähtää K-näppäimellä, ammu J-näppäimellä ja lataa R-näppäimellä.",
+    "Juttele ohikulkijoiden kanssa Y-näppäimellä. F7 vaihtaa puheäänet pelkkään tekstitykseen ja takaisin.",
+    "Allekirjoitetut päivitykset latautuvat yksinpelissä. Käynnistä peli uudelleen, niin ne tulevat käyttöön. F8 näyttää pelin version."
   ],
   "macOSSigned": true,
   "macOSNotarized": false,
@@ -31,9 +31,9 @@
     {
       "platform": "macos",
       "name": "GTA26-Helsinki-macOS.zip",
-      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.215/GTA26-Helsinki-macOS.zip",
-      "bytes": 1748988659,
-      "sha256": "c210c8ad2a82954c6fc24049cc0bbb56c5e7b7478b5b5953a8dfa30d8f4dbfb4"
+      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.263/GTA26-Helsinki-macOS.zip",
+      "bytes": 1776102544,
+      "sha256": "20739c598976308b01ad4abec2f0ee901b277172a729c86eb895f1fe8f05bb8b"
     }
   ]
 }
