@@ -8,14 +8,20 @@
     "Use the same build on all Macs. Open the room menu with I and share the six-digit code privately. Hold Q for nearby voice chat.",
     "Since 1.1.223 you can ride together. Press F beside a stopped car to get in or out and C to switch views.",
     "Talk to residents to hear the new voices. F7 switches to subtitles only.",
-    "In 1.1.227 cars can leave the road, fall into water and dent surfaces. Use V to recover on a nearby road."
+    "In 1.1.227 cars can leave the road, fall into water and dent surfaces. Use V to recover on a nearby road.",
+    "Space jumps on foot, including on the metro. At a stopped tram, press R to board or F to take the driver’s seat. Shift + F chooses the tram beside a car.",
+    "On a city street, 1 selects fists, 2 and 3 equip pistols. Aim with K or the right mouse button, fire with J or a left click, and reload with R.",
+    "Press Y to talk with passersby around Kamppi and Forum. Press Y again to continue or pin a recommendation on the map."
   ],
   "notesFi": [
     "Mac-asennuspaketin versio on 1.1.215. Allekirjoitetut päivitykset latautuvat yksinpelissä. Käynnistä peli uudelleen, niin ne tulevat käyttöön. F8 näyttää pelin version.",
     "Käyttäkää samaa versiota kaikilla Maceilla. Avaa huonevalikko I-näppäimellä ja jaa kuusinumeroinen koodi yksityisesti. Puhu lähellä oleville pelaajille pitämällä Q pohjassa.",
     "Versiosta 1.1.223 lähtien voitte matkustaa yhdessä. Nouse pysähtyneeseen autoon tai poistu kyydistä F-näppäimellä. C vaihtaa kuvakulmaa.",
     "Juttele kaupunkilaisten kanssa ja kuuntele uusia puheääniä. F7 vaihtaa pelkkään tekstitykseen.",
-    "Versiossa 1.1.227 auto voi suistua tieltä, pudota veteen ja jättää jälkiä törmäyksissä. V palauttaa auton läheiselle tielle."
+    "Versiossa 1.1.227 auto voi suistua tieltä, pudota veteen ja jättää jälkiä törmäyksissä. V palauttaa auton läheiselle tielle.",
+    "Välilyönnillä hyppäät myös metrossa. Nouse pysähtyneeseen ratikkaan R-näppäimellä tai siirry kuljettajan paikalle F-näppäimellä. Auton vieressä valitse ratikka painamalla Vaihto + F.",
+    "Kaupungilla 1 vaihtaa nyrkkeihin, 2 ja 3 valitsevat pistoolin. Tähtää K-näppäimellä tai hiiren oikealla painikkeella. Ammu J-näppäimellä tai hiiren vasemmalla painikkeella. R lataa aseen.",
+    "Puhuttele vastaantulijoita Kampin ja Forumin ympäristössä Y-näppäimellä. Paina Y uudelleen, niin voit jatkaa keskustelua tai merkitä suosituksen kartalle."
   ],
   "macOSSigned": true,
   "macOSNotarized": false,
