@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08131d">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>GTA26-Helsinki — Download</title>
+  <meta name="description" content="Download GTA26-Helsinki for macOS 13 or later on Apple silicon and Intel. Explore Helsinki solo or play with friends on the same Wi-Fi.">
+  <link rel="icon" href="./pin.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./site.css">
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <div class="page">
+    <div class="scene" aria-hidden="true">
+      <img src="./malminrinne.png" width="2560" height="1440" alt="" fetchpriority="high">
+    </div>
+
+    <header>
+      <nav aria-label="Help" id="nav">
+        <button data-panel="install" data-text="install" aria-haspopup="dialog">Install &amp; update</button>
+        <button data-panel="together" data-text="together" aria-haspopup="dialog">Play together</button>
+        <div class="languages" role="group" aria-label="Language">
+          <button lang="en" aria-label="English" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button lang="fi" aria-label="Suomi" aria-pressed="false">FI</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <p class="location">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c3.4-5.3 7-9.2 7-13.2a7 7 0 1 0-14 0C5 12.8 8.6 16.7 12 22Z"/></svg>
+        <span>Malminrinne</span> <span>/</span> <span>Kamppi</span>
+      </p>
+      <h1 aria-label="GTA26-Helsinki">
+        <svg viewBox="0 0 434 234" aria-hidden="true">
+          <text x="0" y="112" textLength="434" lengthAdjust="spacingAndGlyphs">GTA<tspan>26</tspan>-</text>
+          <text x="1" y="228" textLength="434" lengthAdjust="spacingAndGlyphs">Helsinki</text>
+        </svg>
+      </h1>
+      <p class="intro" data-text="intro">Explore Helsinki solo or with up to 20 players on the same Wi-Fi.</p>
+
+      <section id="files" aria-label="Download" aria-busy="true">
+        <div id="ready" hidden>
+          <a id="download" rel="noopener noreferrer" aria-describedby="compatibility signing">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+            <span class="action">
+              <span data-text="button">Download for macOS</span>
+              <span id="compatibility">Apple silicon + Intel &nbsp;·&nbsp; macOS 13+</span>
+            </span>
+          </a>
+          <div class="details">
+            <span id="version"></span>
+            <span id="bytes"></span>
+            <button id="copy" aria-label="Copy SHA-256 checksum">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7.5" y="7.5" width="14" height="14" rx="2"/><path d="M15.5 4.5a2 2 0 0 0-2-2h-9a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg>
+              <span>SHA-256</span>
+            </button>
+          </div>
+          <p id="signing"></p>
+        </div>
+        <div id="status">
+          <span id="state" role="status" data-text="loading">Loading downloads…</span>
+          <noscript>Enable JavaScript to load the macOS download.</noscript>
+          <button id="retry" data-text="retry" hidden>Try again</button>
+        </div>
+        <span class="sr" id="notice" role="status"></span>
+      </section>
+    </main>
+
+    <footer>
+      <button data-panel="notes" data-text="notes" aria-haspopup="dialog" disabled>Release notes</button>
+      <svg class="out" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      <time></time>
+      <div class="legal">
+        <button data-panel="about" data-text="about" aria-haspopup="dialog">About</button>
+        <a href="./credits.html#en" data-text="credits">Data &amp; credits</a>
+      </div>
+      <span class="caption">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8a2 2 0 0 1 2-2h3l2-3h6l2 3h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/><circle cx="12" cy="12.7" r="4.3"/></svg>
+        <span data-text="capture">In-game capture</span>
+      </span>
+    </footer>
+  </div>
+
+  <dialog aria-labelledby="heading">
+    <div class="panel">
+      <div class="panel-head">
+        <h2 id="heading" tabindex="-1" autofocus></h2>
+        <button id="close" aria-label="Close">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg>
+        </button>
+      </div>
+      <div id="content"></div>
+    </div>
+  </dialog>
+  <svg width="0" height="0" class="defs" aria-hidden="true">
+    <path id="arrow" d="M12 2v13m-5-5 5 5 5-5M2 14v7h20v-7"/>
+  </svg>
+</body>
+</html>

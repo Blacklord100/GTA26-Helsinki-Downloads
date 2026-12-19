@@ -1,0 +1,29 @@
+{
+  "title": "GTA26-Helsinki",
+  "version": "1.1.215",
+  "revision": "465f35846cd92515f618b94dfba06548bd88cbbe",
+  "released": "2026-12-19",
+  "notes": [
+    "Host a local room with a six-digit code. Find friends on the minimap and reconnect after a brief Wi-Fi interruption.",
+    "Check your microphone from the room menu. Hold Q to speak to nearby players.",
+    "Jump on foot, ride a bike or take the wheel. Explore the Ateneum and Katajanokan Laituri.",
+    "Signed game patches download during solo play and apply the next time you launch."
+  ],
+  "notesFi": [
+    "Luo lähiverkkoon huone kuusinumeroisella koodilla. Kaverit näkyvät pienoiskartalla. Peli yrittää yhdistää uudelleen lyhyen yhteyskatkon jälkeen.",
+    "Testaa mikrofoni huonevalikossa. Puhu lähellä oleville pelaajille pitämällä Q pohjassa.",
+    "Hyppää, pyöräile tai aja autolla. Tutustu Ateneumiin ja Katajanokan Laituriin.",
+    "Allekirjoitetut päivitykset latautuvat yksinpelissä ja tulevat käyttöön seuraavassa käynnistyksessä."
+  ],
+  "macOSSigned": true,
+  "macOSNotarized": false,
+  "downloads": [
+    {
+      "platform": "macos",
+      "name": "GTA26-Helsinki-macOS.zip",
+      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.215/GTA26-Helsinki-macOS.zip",
+      "bytes": 1748988659,
+      "sha256": "c210c8ad2a82954c6fc24049cc0bbb56c5e7b7478b5b5953a8dfa30d8f4dbfb4"
+    }
+  ]
+}
