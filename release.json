@@ -35,5 +35,23 @@
       "bytes": 1776102544,
       "sha256": "20739c598976308b01ad4abec2f0ee901b277172a729c86eb895f1fe8f05bb8b"
     }
-  ]
+  ],
+  "patch": {
+    "version": "1.1.287",
+    "from": "1.1.263",
+    "released": "2026-12-19",
+    "bytes": 543372,
+    "notes": [
+      "A car can go over an edge and into the harbour. F gets you out on dry ground, V keeps you at the wheel. Passengers can return to the road too.",
+      "Listen to different voices at neighbouring shop counters and in clubs. Staff and dancers have new clothing and hand poses.",
+      "Friends see where a car cracked a shop window. Fallen bins roll, and bins, benches and posts stay displaced when you return to the block in the same game.",
+      "Look for the new glass corner at Forum, the wooden Kamppi Chapel and the Sähkötalo shopping arcade."
+    ],
+    "notesFi": [
+      "Jos ajat satama-altaaseen, F vie sinut kuivalle maalle ja V palauttaa auton tielle kanssasi. Myös matkustajat pääsevät takaisin tielle.",
+      "Vierekkäisillä myyntipisteillä ja klubeilla kuuluu eri ääniä. Myyjien ja tanssijoiden asut ja käsien liikkeet ovat uudistuneet.",
+      "Kaverit näkevät auton rikkomaan näyteikkunaan jääneet säröt. Roska-astiat vierivät. Kaatuneet tolpat, penkit ja roska-astiat pysyvät paikoillaan, kun palaat kortteliin saman pelin aikana.",
+      "Käy katsomassa Forumin lasikulmaa, Kampin kappelin puuverhousta ja Sähkötalon kauppakujaa."
+    ]
+  }
 }
