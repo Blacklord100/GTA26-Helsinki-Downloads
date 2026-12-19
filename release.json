@@ -37,21 +37,19 @@
     }
   ],
   "patch": {
-    "version": "1.1.287",
+    "version": "1.1.297",
     "from": "1.1.263",
     "released": "2026-12-19",
-    "bytes": 543372,
+    "bytes": 2769660,
     "notes": [
-      "A car can go over an edge and into the harbour. F gets you out on dry ground, V keeps you at the wheel. Passengers can return to the road too.",
-      "Listen to different voices at neighbouring shop counters and in clubs. Staff and dancers have new clothing and hand poses.",
-      "Friends see where a car cracked a shop window. Fallen bins roll, and bins, benches and posts stay displaced when you return to the block in the same game.",
-      "Look for the new glass corner at Forum, the wooden Kamppi Chapel and the Sähkötalo shopping arcade."
+      "Press E to enter Forum from Mannerheimintie or Simonkatu. F3 opens the 46-shop directory. Press M for the three-level map. In a room, friends see your floor and the nearest entrance.",
+      "Walk both flights of stairs beside Kamppi Chapel. Drive down the Simonkatu ramp to P-CityForum, turn around and return to the street. This covers the entrance and turning area.",
+      "Stop a line 9 tram with a car. Press R to board at an open door, then F to take the controls. The operator stands up and moves aside. Use C to change your view, T to clear your own blocking vehicle and F to give the controls back at a stop."
     ],
     "notesFi": [
-      "Jos ajat satama-altaaseen, F vie sinut kuivalle maalle ja V palauttaa auton tielle kanssasi. Myös matkustajat pääsevät takaisin tielle.",
-      "Vierekkäisillä myyntipisteillä ja klubeilla kuuluu eri ääniä. Myyjien ja tanssijoiden asut ja käsien liikkeet ovat uudistuneet.",
-      "Kaverit näkevät auton rikkomaan näyteikkunaan jääneet säröt. Roska-astiat vierivät. Kaatuneet tolpat, penkit ja roska-astiat pysyvät paikoillaan, kun palaat kortteliin saman pelin aikana.",
-      "Käy katsomassa Forumin lasikulmaa, Kampin kappelin puuverhousta ja Sähkötalon kauppakujaa."
+      "Astu Forumiin Mannerheimintieltä tai Simonkadulta E-näppäimellä. F3 avaa 46 liikkeen luettelon ja M kolmen kerroksen kartan. Moninpelissä kaverit näkevät kerroksesi ja lähimmän sisäänkäynnin.",
+      "Kulje molemmat portaikot Kampin kappelin vieressä. Aja Simonkadulta alas P-CityForumiin, käänny ympäri ja palaa kadulle. Pelissä ovat mukana sisäänajo ja kääntöpaikka.",
+      "Pysäytä linjan 9 ratikka autolla. Nouse avoimesta ovesta kyytiin R-näppäimellä ja siirry ohjaamoon F-näppäimellä. Kuljettaja nousee ja väistyy. Vaihda näkymää C:llä ja siirrä oma autosi pois raiteilta T:llä. Luovuta ohjaamo takaisin F:llä ratikan ollessa pysähdyksissä."
     ]
   }
 }
