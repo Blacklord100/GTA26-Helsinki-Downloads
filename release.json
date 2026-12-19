@@ -5,6 +5,7 @@
   "released": "2026-12-19",
   "notes": [
     "The Mac installer includes 1.1.215. The game checks for signed patches during solo play. Launch again to apply them. F8 shows the current build.",
+    "Update to 1.1.255 or later and press ? or F1 for the full control guide. Solo play pauses while you read. Rooms stay connected.",
     "Use the same build on all Macs. Open the room menu with I and share the six-digit code privately. Hold Q for nearby voice chat.",
     "Since 1.1.223 you can ride together. Press F beside a stopped car to get in or out and C to switch views.",
     "Talk to residents to hear the new voices. F7 switches to subtitles only.",
@@ -15,6 +16,7 @@
   ],
   "notesFi": [
     "Mac-asennuspaketin versio on 1.1.215. Allekirjoitetut päivitykset latautuvat yksinpelissä. Käynnistä peli uudelleen, niin ne tulevat käyttöön. F8 näyttää pelin version.",
+    "Päivitä vähintään versioon 1.1.255. Avaa ohjeet kysymysmerkillä tai F1-näppäimellä. Yksinpeli pysähtyy lukemisen ajaksi. Yhteys pelihuoneeseen säilyy.",
     "Käyttäkää samaa versiota kaikilla Maceilla. Avaa huonevalikko I-näppäimellä ja jaa kuusinumeroinen koodi yksityisesti. Puhu lähellä oleville pelaajille pitämällä Q pohjassa.",
     "Versiosta 1.1.223 lähtien voitte matkustaa yhdessä. Nouse pysähtyneeseen autoon tai poistu kyydistä F-näppäimellä. C vaihtaa kuvakulmaa.",
     "Juttele kaupunkilaisten kanssa ja kuuntele uusia puheääniä. F7 vaihtaa pelkkään tekstitykseen.",
