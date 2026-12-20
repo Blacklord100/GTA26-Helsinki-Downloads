@@ -37,23 +37,25 @@
     }
   ],
   "patch": {
-    "version": "1.1.437",
+    "version": "1.1.519",
     "from": "1.1.263",
     "released": "2026-12-20",
-    "bytes": 46977272,
+    "bytes": 71157788,
     "notes": [
-      "Walk west from Kurvi to Helsinginkatu 19. At 08:15 the first people are waiting for food. Come back at 10:30, talk with Y and follow the bags towards Fleminginkatu.",
-      "Take the metro to Itäkeskus. Order at Little Saigon in the Itis market hall. Try four noodle dishes and two coffees, then eat or drink right there.",
-      "Try driving and sitting in the same car with friends of different heights. The wheel, pedals, seat belts, headliner and rear window now fit the four car interiors.",
-      "Walk through the two avenues of trees in Esplanadi. Look for the paired lamps and benches, then take the steps up to Kappeli or cycle behind it along Eteläesplanadi.",
-      "The game now loads the online lobby’s controls before it starts preparing pedestrians, to reduce the chance of a crash at startup."
+      "Explore the city from a new Senate Square title screen. Press Esc to pause solo play, change settings or open the map.",
+      "The patch brings the menu to older Mac apps. An older app keeps its existing Dock icon and launch picture. It may spend longer preparing graphics on first launch.",
+      "Keep the car you pick, including its body, paint and gauges. The coupé can reach 250 km/h in solo play and updated local rooms.",
+      "Bike and metro transfers keep the previous view visible while new streets load. A destination gets priority during a second map jump.",
+      "Visit Marimekko Esplanadi and Happy Hand on Helsinginkatu. Try on jeans or ask about the price. Hear new music on Vaasankatu.",
+      "Traffic, terrain, cloth and wheel rendering do less work without reducing the chosen graphics settings."
     ],
     "notesFi": [
-      "Kävele Kurvista länteen osoitteeseen Helsinginkatu 19. Aamulla klo 8.15 ensimmäiset ihmiset odottavat jo ruokajakelua. Palaa klo 10.30, juttele Y-näppäimellä ja seuraa kassien kanssa lähteviä ihmisiä Fleminginkadulle.",
-      "Aja metrolla Itäkeskukseen. Itiksen kauppahallissa Little Saigonin tiskiltä saa neljää ruoka-annosta ja kahdenlaista kahvia. Voit syödä ja juoda ostoksesi.",
-      "Kokeile auton kyytiä eripituisten kavereiden kanssa. Ratti, polkimet, turvavyöt, sisäkatto ja takalasi on sovitettu erikseen neljään automalliin.",
-      "Kulje Esplanadin puukujia pitkin. Etsi puiston kaksoisvalaisimet ja penkit. Nouse Kappelin portaita tai pyöräile ravintolan takaa Eteläesplanadia pitkin.",
-      "Peli lataa nyt verkkopelin valikkokomennot ennen jalankulkijoiden hahmoja. Muutoksen tarkoitus on ehkäistä kaatumisia käynnistyksen yhteydessä."
+      "Aloita Senaatintorin uudesta päävalikosta. Esc keskeyttää yksinpelin ja avaa asetukset ja kartan.",
+      "Päivitys tuo uuden valikon myös aiemmin asennettuun peliin. Vanhan Mac-sovelluksen Dock-kuvake ja käynnistyskuva säilyvät. Grafiikan valmistelu voi kestää ensimmäisellä käynnistyskerralla tavallista kauemmin.",
+      "Saat käyttöösi valitsemasi auton omine väreineen ja mittareineen. Coupén huippunopeus on 250 km/h yksinpelissä ja päivitetyissä lähiverkkopeleissä.",
+      "Edellinen näkymä pysyy ruudulla pyörän ja metron siirtymissä, kunnes uudet kadut ovat valmiina. Uusi kohde saa etusijan, jos vaihdat sitä latauksen aikana.",
+      "Käy Marimekon Esplanadin myymälässä ja Helsinginkadun Happy Handissa. Sovita farkkuja tai kysy hintaa. Kuuntele uutta musiikkia Vaasankadulla.",
+      "Liikenteen, maaston, kankaiden ja pyörien käsittely kuormittaa konetta vähemmän. Grafiikka-asetukset säilyvät ennallaan."
     ]
   }
 }
