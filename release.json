@@ -37,23 +37,23 @@
     }
   ],
   "patch": {
-    "version": "1.1.421",
+    "version": "1.1.437",
     "from": "1.1.263",
     "released": "2026-12-20",
-    "bytes": 42350528,
+    "bytes": 46977272,
     "notes": [
-      "Pick a Friday start on foot with Shift + O or F5. Try Kurvi at 10:30 and again at 23:45. The clock changes services and nearby conversations while keeping your place and route.",
-      "Host a room at 10:30 in November or choose one of three other starts. O shows the shared street clock. Late arrivals and reconnects catch up with the host.",
-      "Visit Helsinginkatu 19. Look in the Alkovi gallery window, try Happy Hand and order a meat pie at the kiosk. On Friday from 10 to 13 you can collect a bag at Hurstin apu and open it with B.",
-      "Ride both ways on the Eteläesplanadi cycle path. Follow the small cycle signals through crossings or drive along either eastbound car lane.",
-      "Look up at dusk. Shop windows, office floors and apartments have different interiors and lights. Watch the feet of people crossing a kerb, too."
+      "Walk west from Kurvi to Helsinginkatu 19. At 08:15 the first people are waiting for food. Come back at 10:30, talk with Y and follow the bags towards Fleminginkatu.",
+      "Take the metro to Itäkeskus. Order at Little Saigon in the Itis market hall. Try four noodle dishes and two coffees, then eat or drink right there.",
+      "Try driving and sitting in the same car with friends of different heights. The wheel, pedals, seat belts, headliner and rear window now fit the four car interiors.",
+      "Walk through the two avenues of trees in Esplanadi. Look for the paired lamps and benches, then take the steps up to Kappeli or cycle behind it along Eteläesplanadi.",
+      "The game now loads the online lobby’s controls before it starts preparing pedestrians, to reduce the chance of a crash at startup."
     ],
     "notesFi": [
-      "Valitse perjantain aloitusaika kadulla painamalla Shift + O tai F5. Käy Kurvissa klo 10.30 ja uudestaan klo 23.45. Kellonaika vaikuttaa palveluihin ja keskusteluihin. Sijainti ja reitti säilyvät.",
-      "Voit aloittaa yhteispelin marraskuussa klo 10.30 tai valita kolmesta muusta ajasta. O näyttää yhteisen kellonajan. Myös myöhemmin liittyvät ja yhteyden menettäneet pääsevät samaan aikaan muiden kanssa.",
-      "Käy osoitteessa Helsinginkatu 19. Tutki Alkovin näyteikkunaa, poikkea Happy Handissa ja tilaa kioskilta lihapiirakka. Perjantaina klo 10–13 voit hakea ruokakassin Hurstin avusta ja avata sen B-näppäimellä.",
-      "Aja Eteläesplanadin kaksisuuntaista pyörätietä ja seuraa pyöräliikenteen omia valoja. Autolla voit valita kumman tahansa itään vievistä kaistoista.",
-      "Katso hämärällä ylös. Näyteikkunoiden, toimistojen ja asuntojen takana näkyy erilaisia huoneita ja valoja. Jalankulkijoiden jalat osuvat nyt paremmin reunakiveen."
+      "Kävele Kurvista länteen osoitteeseen Helsinginkatu 19. Aamulla klo 8.15 ensimmäiset ihmiset odottavat jo ruokajakelua. Palaa klo 10.30, juttele Y-näppäimellä ja seuraa kassien kanssa lähteviä ihmisiä Fleminginkadulle.",
+      "Aja metrolla Itäkeskukseen. Itiksen kauppahallissa Little Saigonin tiskiltä saa neljää ruoka-annosta ja kahdenlaista kahvia. Voit syödä ja juoda ostoksesi.",
+      "Kokeile auton kyytiä eripituisten kavereiden kanssa. Ratti, polkimet, turvavyöt, sisäkatto ja takalasi on sovitettu erikseen neljään automalliin.",
+      "Kulje Esplanadin puukujia pitkin. Etsi puiston kaksoisvalaisimet ja penkit. Nouse Kappelin portaita tai pyöräile ravintolan takaa Eteläesplanadia pitkin.",
+      "Peli lataa nyt verkkopelin valikkokomennot ennen jalankulkijoiden hahmoja. Muutoksen tarkoitus on ehkäistä kaatumisia käynnistyksen yhteydessä."
     ]
   }
 }
