@@ -1,6 +1,6 @@
 # GTA26-Helsinki
 
-[![GTA26-Helsinki cover at Senate Square](./senaatintori.webp)](https://blacklord100.github.io/GTA26-Helsinki-Downloads/)
+[![GTA26-Helsinki at Senate Square](./senaatintori-title.png)](https://blacklord100.github.io/GTA26-Helsinki-Downloads/)
 
 A free, independent Helsinki game for Mac. Play solo or meet up to 19 friends on your local network.
 
