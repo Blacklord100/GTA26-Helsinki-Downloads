@@ -37,23 +37,19 @@
     }
   ],
   "patch": {
-    "version": "1.1.345",
+    "version": "1.1.357",
     "from": "1.1.263",
     "released": "2026-12-20",
-    "bytes": 9342392,
+    "bytes": 16544624,
     "notes": [
-      "Walk across Vaasanpuistikko in Sörnäinen. Try the glazed stairs at A or either lift entrance at B. Look for the round vent, trees and nine individual chairs that react to impacts.",
-      "Find Marimekko on level 1 in Kamppi. Walk from Narinkka to the display, buy an item at the counter and wear it back outside.",
-      "Cross Pitkäsilta or Hakaniemensilta. The bridge approaches, stonework, railings and waterfront now meet the measured banks more closely.",
-      "On Katajanokka, drive under the white office at Kanavaranta 1. Take the new stairs up the rock to Uspenski Cathedral.",
-      "Look at the hand holding a drink as the cup rises. The fingers, wrist, elbow and shirt collars move more naturally in close views."
+      "Walk through Kurvi at different hours. Twenty new voiced encounters follow the square, the market, Vaasankatu and Kaikukatu, from the morning commute to the end of a club shift. Press Y to talk.",
+      "Your character’s eyes now move, blink and turn toward the speaker during conversations.",
+      "Look through the windows at Marimekko in Forum and enter from the shopping centre."
     ],
     "notesFi": [
-      "Kulje Sörnäisten Vaasanpuistikon läpi. Kokeile A-sisäänkäynnin lasiseinäistä porrashuonetta ja B-sisäänkäynnin molempia hissejä. Aukiolla on pyöreä ilmanvaihtokuilu, puita ja yhdeksän törmäyksissä liikkuvaa tuolia.",
-      "Etsi Marimekko Kampin ensimmäisestä kerroksesta. Kävele Narinkalta myymälään, osta vaate kassalta ja pue se päälle paluumatkalle.",
-      "Ylitä Pitkäsilta tai Hakaniemensilta. Siltojen liittymät, kivirakenteet, kaiteet ja rantaviiva noudattavat aiempaa tarkemmin mittausaineistoa.",
-      "Aja Katajanokalla Kanavaranta 1:n valkoisen toimistotalon pylväikön läpi. Nouse uusia portaita kalliolle Uspenskin katedraalille.",
-      "Seuraa kättä, kun hahmo nostaa mukin huulilleen. Sormet, ranne, kyynärpää ja paidan kaulus liikkuvat lähikuvissa aiempaa luontevammin."
+      "Käy Kurvissa eri kellonaikoina. Torilla, hallin kulmilla, Vaasankadulla ja Kaikukadulla on 20 uutta puhuttua kohtaamista aamun työmatkoista yökerhon sulkemiseen. Aloita keskustelu Y-näppäimellä.",
+      "Pelihahmosi räpäyttää silmiään ja kääntää keskustelussa katseensa puhujaan.",
+      "Katso sisään Forumin Marimekon näyteikkunoista ja astu myymälään kauppakeskuksen puolelta."
     ]
   }
 }
