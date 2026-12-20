@@ -37,19 +37,21 @@
     }
   ],
   "patch": {
-    "version": "1.1.357",
+    "version": "1.1.374",
     "from": "1.1.263",
     "released": "2026-12-20",
-    "bytes": 16544624,
+    "bytes": 17017768,
     "notes": [
-      "Walk through Kurvi at different hours. Twenty new voiced encounters follow the square, the market, Vaasankatu and Kaikukatu, from the morning commute to the end of a club shift. Press Y to talk.",
-      "Your character’s eyes now move, blink and turn toward the speaker during conversations.",
-      "Look through the windows at Marimekko in Forum and enter from the shopping centre."
+      "Press I to host or join a room. Choose a face, build, height, hair, glasses and outfit, then drag the preview to turn. Your look is saved on this Mac when you join. Solo play stays separate.",
+      "Follow friends on the minimap as soon as they reconnect. Exact place names now come first in map searches, and scrolling keeps visible streets on screen.",
+      "Walk through the Kaikukatu courtyard and up the stairs to Kaiku. Explore both bars, the dance floor and Kammari.",
+      "Cars steer more gradually on the keyboard. Wet roads and hard braking affect grip. Watch your character’s hands follow the wheel as you turn."
     ],
     "notesFi": [
-      "Käy Kurvissa eri kellonaikoina. Torilla, hallin kulmilla, Vaasankadulla ja Kaikukadulla on 20 uutta puhuttua kohtaamista aamun työmatkoista yökerhon sulkemiseen. Aloita keskustelu Y-näppäimellä.",
-      "Pelihahmosi räpäyttää silmiään ja kääntää keskustelussa katseensa puhujaan.",
-      "Katso sisään Forumin Marimekon näyteikkunoista ja astu myymälään kauppakeskuksen puolelta."
+      "Avaa verkkopeli I-näppäimellä. Valitse kasvot, vartalo, pituus, hiukset, silmälasit ja asu. Käännä hahmoa hiirellä. Ulkoasu tallentuu tälle Macille, kun liityt peliin. Yksinpelin hahmo säilyy ennallaan.",
+      "Näet kaverisi pienoiskartalla heti yhteyden palauduttua. Karttahaku näyttää ensin nimeltään täsmäävät paikat. Kadut pysyvät näkyvissä karttaa siirrettäessä.",
+      "Kulje Kaikukadun sisäpihan kautta portaita ylös Kaikuun. Tutustu molempiin baareihin, tanssilattiaan ja Kammariin.",
+      "Auto kääntyy näppäimistöllä aiempaa pehmeämmin. Märkä tie ja voimakas jarrutus vaikuttavat pitoon. Hahmon kädet seuraavat ohjauspyörän liikettä."
     ]
   }
 }
