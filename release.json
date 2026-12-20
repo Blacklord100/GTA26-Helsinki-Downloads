@@ -37,19 +37,21 @@
     }
   ],
   "patch": {
-    "version": "1.1.297",
+    "version": "1.1.327",
     "from": "1.1.263",
-    "released": "2026-12-19",
-    "bytes": 2769660,
+    "released": "2026-12-20",
+    "bytes": 7951540,
     "notes": [
-      "Press E to enter Forum from Mannerheimintie or Simonkatu. F3 opens the 46-shop directory. Press M for the three-level map. In a room, friends see your floor and the nearest entrance.",
-      "Walk both flights of stairs beside Kamppi Chapel. Drive down the Simonkatu ramp to P-CityForum, turn around and return to the street. This covers the entrance and turning area.",
-      "Stop a line 9 tram with a car. Press R to board at an open door, then F to take the controls. The operator stands up and moves aside. Use C to change your view, T to clear your own blocking vehicle and F to give the controls back at a stop."
+      "Find Marimekko Aleksinkulma in the map. Enter from Keskuskatu, talk to the cashier, browse clothes, try on Maridenim and walk upstairs. The street now includes the Domus Litonii roof, neighbouring displays and the eastern pedestrian passage.",
+      "Cross the Katajanokka canal on foot or by car. The three crossings now have continuous banks, stonework and railings. Look for the red lightship Relandersgrund from the quay.",
+      "The upper streets along Lapinrinne stay separate from the bus ramp. Drive in and out of the parking approaches on Ruoholahdenkatu, Olavinkatu and Jaakonkatu.",
+      "On short moves between Forum entrances the crowd keeps walking. Close conversations show revised eyes, hair, collars and shadows. Both players now see displaced benches and bins settle in the same place."
     ],
     "notesFi": [
-      "Astu Forumiin Mannerheimintieltä tai Simonkadulta E-näppäimellä. F3 avaa 46 liikkeen luettelon ja M kolmen kerroksen kartan. Moninpelissä kaverit näkevät kerroksesi ja lähimmän sisäänkäynnin.",
-      "Kulje molemmat portaikot Kampin kappelin vieressä. Aja Simonkadulta alas P-CityForumiin, käänny ympäri ja palaa kadulle. Pelissä ovat mukana sisäänajo ja kääntöpaikka.",
-      "Pysäytä linjan 9 ratikka autolla. Nouse avoimesta ovesta kyytiin R-näppäimellä ja siirry ohjaamoon F-näppäimellä. Kuljettaja nousee ja väistyy. Vaihda näkymää C:llä ja siirrä oma autosi pois raiteilta T:llä. Luovuta ohjaamo takaisin F:llä ratikan ollessa pysähdyksissä."
+      "Hae kartalta Marimekko Aleksinkulma. Käy sisään Keskuskadulta, juttele myyjän kanssa, sovita Maridenim-farkkuja ja nouse yläkertaan. Domus Litoniin katto, naapuriliikkeiden ikkunat ja itäpään läpikulkukäytävä ovat mukana.",
+      "Ylitä Katajanokan kanava kävellen tai autolla. Kolmen sillan kohdalla on uudet rantamuurit, kiveykset ja kaiteet. Rannasta näkyy punainen majakkalaiva Relandersgrund.",
+      "Lapinrinteessä kadut ja bussiramppi ovat nyt eri tasoilla. Kokeile pysäköintihallien sisäänajoja Ruoholahdenkadulla, Olavinkadulla ja Jaakonkadulla.",
+      "Jalankulkijat jatkavat matkaansa, kun siirryt Forumin ovelta toiselle. Keskusteluissa näkyvät tarkemmat silmät, hiukset, kaulukset ja varjot. Moninpelissä törmäyksessä irronneet penkit ja roska-astiat pysähtyvät nyt samaan paikkaan kaikilla."
     ]
   }
 }
