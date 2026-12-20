@@ -37,21 +37,25 @@
     }
   ],
   "patch": {
-    "version": "1.1.386",
+    "version": "1.1.407",
     "from": "1.1.263",
     "released": "2026-12-20",
-    "bytes": 26209436,
+    "bytes": 41842660,
     "notes": [
-      "Walk from Itäkeskus metro across Tallinnanaukio and the Hansakuja footbridge to Stoa. Continue into the Puhos courtyard and climb the stairs to the upper shops. The door prompt follows your floor.",
-      "Enter S-market Vaasanhalli from the square or Helsinginkatu. Pick up a cinnamon bun and pay at a staffed or self-service checkout.",
-      "Watch people turn to you and speak when you press Y. Face movement, hairlines, ponytails and knitted hats now follow each head more closely.",
-      "Drive into the shallows on gently sloping beaches. Tyres stay in contact until the car loses support. If you have to get out, nearby dry land takes priority."
+      "Meet seven recurring residents on the walk from Itäkeskus metro to Stoa and Puhos. Press Y to hear stories on both levels of the arcade.",
+      "Enter Itis directly from Tallinnanaukio. Follow the shorter indoor route into Kauppahalli for Little Saigon. When a friend is shopping, their map pin guides you towards a useful entrance and shows their floor.",
+      "Drive from Kamppi past Forum, Stockmann and Market Square. The Uspenski parking court now has two connected levels, and the ramp no longer stops the car in a hidden dip.",
+      "Watch tyre tracks build up in the sand, right down to the wet edge. Six Helsinki beaches now have surveyed sand boundaries. At Aurinkolahti you can drive into the shallows and reverse out.",
+      "Walk slowly, turn or break into a run. Feet stay closer to their planted positions as your shoulders move with each step.",
+      "Use the same street destination as a friend. When there’s room, you arrive beside each other and can get straight into the same car with F."
     ],
     "notesFi": [
-      "Kävele Itäkeskuksen metroasemalta Tallinnanaukion ja Hansakujan kävelysillan kautta Stoaan. Jatka Puhoksen sisäpihalle ja nouse portaita ylätason liikkeisiin. Oven teksti vaihtuu kerroksen mukaan.",
-      "Astu S-market Vaasanhalliin aukion tai Helsinginkadun puolelta. Ota korvapuusti ja maksa kassalla tai itsepalvelukassalla.",
-      "Paina Y ja katso, miten ohikulkija kääntyy puoleesi ja puhuu. Kasvojen liikkeet, hiusrajat, poninhännät ja neulepipot on sovitettu tarkemmin kullekin hahmolle.",
-      "Aja loivalla rannalla matalaan veteen. Renkaat seuraavat pohjaa niin kauan kuin se kantaa autoa. Jos joudut poistumaan autosta, pääset ensisijaisesti lähimpään kuivaan paikkaan."
+      "Tapaa seitsemän tuttua kasvoa matkalla Itäkeskuksen metroasemalta Stoaan ja Puhokselle. Paina Y, niin kuulet tarinoita ostoskeskuksen molemmissa kerroksissa.",
+      "Astu Itikseen suoraan Tallinnanaukiolta. Seuraa lyhyempää reittiä Kauppahallin Little Saigoniin. Kun kaveri on kaupoilla, kartta näyttää kerroksen ja sopivan sisäänkäynnin.",
+      "Aja Kampista Forumin ja Stockmannin ohi Kauppatorille. Uspenskin katedraalin pysäköintialueen kahden tason välinen luiska on korjattu. Auto ei enää juutu kuoppaan.",
+      "Renkaanjäljet näkyvät hiekassa vesirajaan asti. Kuudella Helsingin uimarannalla hiekan rajat on tarkistettu ilmakuvista. Aurinkolahdessa voit ajaa rantaveteen ja peruuttaa takaisin.",
+      "Kävele hitaasti, käänny tai lähde juoksuun. Jalat luistavat vähemmän, ja hartiat myötäilevät askelia.",
+      "Valitse kartalta sama kohde kuin kaverisi. Jos kadulla on tilaa, päädytte vierekkäin. Samaan autoon pääsette painamalla F."
     ]
   }
 }
