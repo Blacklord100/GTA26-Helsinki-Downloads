@@ -37,21 +37,21 @@
     }
   ],
   "patch": {
-    "version": "1.1.374",
+    "version": "1.1.386",
     "from": "1.1.263",
     "released": "2026-12-20",
-    "bytes": 17017768,
+    "bytes": 26209436,
     "notes": [
-      "Press I to host or join a room. Choose a face, build, height, hair, glasses and outfit, then drag the preview to turn. Your look is saved on this Mac when you join. Solo play stays separate.",
-      "Follow friends on the minimap as soon as they reconnect. Exact place names now come first in map searches, and scrolling keeps visible streets on screen.",
-      "Walk through the Kaikukatu courtyard and up the stairs to Kaiku. Explore both bars, the dance floor and Kammari.",
-      "Cars steer more gradually on the keyboard. Wet roads and hard braking affect grip. Watch your character’s hands follow the wheel as you turn."
+      "Walk from Itäkeskus metro across Tallinnanaukio and the Hansakuja footbridge to Stoa. Continue into the Puhos courtyard and climb the stairs to the upper shops. The door prompt follows your floor.",
+      "Enter S-market Vaasanhalli from the square or Helsinginkatu. Pick up a cinnamon bun and pay at a staffed or self-service checkout.",
+      "Watch people turn to you and speak when you press Y. Face movement, hairlines, ponytails and knitted hats now follow each head more closely.",
+      "Drive into the shallows on gently sloping beaches. Tyres stay in contact until the car loses support. If you have to get out, nearby dry land takes priority."
     ],
     "notesFi": [
-      "Avaa verkkopeli I-näppäimellä. Valitse kasvot, vartalo, pituus, hiukset, silmälasit ja asu. Käännä hahmoa hiirellä. Ulkoasu tallentuu tälle Macille, kun liityt peliin. Yksinpelin hahmo säilyy ennallaan.",
-      "Näet kaverisi pienoiskartalla heti yhteyden palauduttua. Karttahaku näyttää ensin nimeltään täsmäävät paikat. Kadut pysyvät näkyvissä karttaa siirrettäessä.",
-      "Kulje Kaikukadun sisäpihan kautta portaita ylös Kaikuun. Tutustu molempiin baareihin, tanssilattiaan ja Kammariin.",
-      "Auto kääntyy näppäimistöllä aiempaa pehmeämmin. Märkä tie ja voimakas jarrutus vaikuttavat pitoon. Hahmon kädet seuraavat ohjauspyörän liikettä."
+      "Kävele Itäkeskuksen metroasemalta Tallinnanaukion ja Hansakujan kävelysillan kautta Stoaan. Jatka Puhoksen sisäpihalle ja nouse portaita ylätason liikkeisiin. Oven teksti vaihtuu kerroksen mukaan.",
+      "Astu S-market Vaasanhalliin aukion tai Helsinginkadun puolelta. Ota korvapuusti ja maksa kassalla tai itsepalvelukassalla.",
+      "Paina Y ja katso, miten ohikulkija kääntyy puoleesi ja puhuu. Kasvojen liikkeet, hiusrajat, poninhännät ja neulepipot on sovitettu tarkemmin kullekin hahmolle.",
+      "Aja loivalla rannalla matalaan veteen. Renkaat seuraavat pohjaa niin kauan kuin se kantaa autoa. Jos joudut poistumaan autosta, pääset ensisijaisesti lähimpään kuivaan paikkaan."
     ]
   }
 }
