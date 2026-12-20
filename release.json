@@ -37,5 +37,27 @@
       "bytes": 1996518404,
       "sha256": "6172e270857fc9fd0de37ad6d8a17e822ce4bc3910b1ded77e71f3b1a92ede1d"
     }
-  ]
+  ],
+  "patch": {
+    "version": "1.1.575",
+    "from": "1.1.519",
+    "released": "2026-12-20",
+    "bytes": 23550436,
+    "notes": [
+      "Press F beside a stopped car to get in, then B for the driver’s view. The game prepares steering wheels, cabin trim and bike poses ahead of time. Cracked glass and damaged lights use the same contact points with fewer pauses.",
+      "When a local connection drops during a shared drive, your seat stays visible while the room holds it. A hollow map marker shows the reserved seat. The passenger’s view eases back into motion after a short interruption.",
+      "Walk the Wrede passage between Mikonkatu and Pohjoisesplanadi. Look for the curved entrance to Svenska Teatern and the stepped granite walls below Uspenski Cathedral.",
+      "Talk to people with Y to see the revised eyes, eyelids, mouths and hairlines. The first launch after this update can take longer while your Mac prepares new graphics.",
+      "Street tiles and tram drivers take less work to load. Full-screen menus pause the hidden 3D view. Your display resolution, graphics settings and frame rate limit stay the same.",
+      "Get the signed update during solo play. Press F8 to check progress and restart to apply it. Everyone in a local room should use the same update."
+    ],
+    "notesFi": [
+      "Nouse pysähtyneeseen autoon F-näppäimellä ja vaihda kuljettajan näkymään B-näppäimellä. Ratti, matkustamon yksityiskohdat ja pyöräilyasennot valmistellaan etukäteen. Lasin ja valojen rikkoutuminen aiheuttaa vähemmän nykäyksiä.",
+      "Jos yhteys katkeaa yhteisellä ajomatkalla, matkustaja pysyy näkyvissä paikkavarauksen ajan. Kartalla varattu paikka näkyy onttona merkkinä. Lyhyen katkon jälkeen matkustajan näkymä palaa pehmeästi liikkeeseen.",
+      "Kävele Wreden käytävää Mikonkadulta Pohjoisesplanadille. Etsi Svenska Teaternin kaareva sisäänkäynti ja Uspenskin katedraalin alapuoliset porrastetut graniittimuurit.",
+      "Puhu vastaantulijoille Y-näppäimellä. Hahmojen silmiä, silmäluomia, suita ja hiusrajoja on tarkennettu. Ensimmäinen käynnistys päivityksen jälkeen voi kestää tavallista kauemmin, kun Mac valmistelee uutta grafiikkaa.",
+      "Kaupunkialueiden ja raitiovaununkuljettajien lataaminen on kevyempää. Koko näytön valikko pysäyttää taustalle jäävän 3D-näkymän piirron. Näytön tarkkuus, grafiikka-asetukset ja kuvataajuusraja säilyvät ennallaan.",
+      "Allekirjoitettu päivitys latautuu yksinpelissä. Tarkista latauksen tila F8-näppäimellä ja käynnistä peli uudelleen. Kaikilla saman pelihuoneen pelaajilla kannattaa olla sama versio."
+    ]
+  }
 }
