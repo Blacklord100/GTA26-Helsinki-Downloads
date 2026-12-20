@@ -1,9 +1,9 @@
 :root {
   color-scheme: dark;
-  --orange: #ffad63;
+  --sky: #97dcff;
   font: 100%/1.6 "Helvetica Neue", Arial, sans-serif;
   color: #e3e5e5;
-  background: #08131d;
+  background: #08182b;
   -webkit-text-size-adjust: 100%;
   -webkit-font-smoothing: antialiased;
 }
@@ -12,12 +12,12 @@ body { margin: 0 }
 article { margin: auto; width: min(45rem, 88vw); padding: 2rem 0 4rem }
 #fi:not(:target), #fi:target ~ #en { display: none }
 nav { display: flex; justify-content: space-between; gap: .75rem; align-items: baseline }
-nav a:first-child, .back { font-weight: 650; color: #f8f6ec; text-decoration: none }
-nav span, a { color: var(--orange) }
+nav a:first-child, .back { font-weight: 650; color: #fff7e2; text-decoration: none }
+nav span, a { color: var(--sky) }
 a { text-underline-offset: .2em; text-decoration-thickness: .075em }
 a:hover { color: white; text-decoration: underline }
-a:focus-visible { outline: 3px solid var(--orange); outline-offset: .25rem }
-h1, h2 { color: #f8f6ec; line-height: 1.06; letter-spacing: -.045em; text-wrap: balance }
+a:focus-visible { outline: 3px solid var(--sky); outline-offset: .25rem }
+h1, h2 { color: #fff7e2; line-height: 1.06; letter-spacing: -.045em; text-wrap: balance }
 h1 { margin: clamp(2.5rem, 8vh, 6rem) 0 0; font-size: clamp(2.7rem, 8vw, 5rem) }
 h2 { font-size: clamp(1.65rem, 4vw, 2.15rem); margin: 0 0 .85rem }
 p { font-size: clamp(1rem, 2vw, 1.12rem); margin: .85em 0; overflow-wrap: anywhere }

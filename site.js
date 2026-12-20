@@ -12,7 +12,8 @@ const strings = {
     unavailable: "Downloads unavailable", empty: "No builds available yet", retry: "Try again",
     copy: "Copy SHA-256 checksum", copied: "Copied", done: "SHA-256 checksum copied.",
     checksum: "SHA-256 checksum", manual: "Select and copy this checksum manually.",
-    capture: "In-game capture", notes: "Release notes", noNotes: "No notes for this release.",
+    capture: "In-game capture", street: "Driving alongside a tram on Malminrinne in Kamppi",
+    artwork: "The front page shows illustrated cover art. This frame is from the Mac game.", notes: "Release notes", noNotes: "No notes for this release.",
     about: "About", credits: "Data & credits", close: "Close",
     independent: "GTA26-Helsinki is an independent game set in Helsinki. It is unaffiliated with Rockstar Games, Take-Two, or the venues and operators depicted in the game.",
     extract: "Open the ZIP and move GTA26-Helsinki.app to Applications.",
@@ -44,7 +45,8 @@ const strings = {
     empty: "Ladattavia versioita ei ole vielä", retry: "Yritä uudelleen",
     copy: "Kopioi SHA-256-tarkistussumma", copied: "Kopioitu", done: "SHA-256-tarkistussumma kopioitu.",
     checksum: "SHA-256-tarkistussumma", manual: "Valitse ja kopioi tarkistussumma.",
-    capture: "Kuva pelistä", notes: "Julkaisutiedot", noNotes: "Tästä versiosta ei ole julkaisutietoja.",
+    capture: "Kuva pelistä", street: "Auto ja raitiovaunu Kampin Malminrinteessä",
+    artwork: "Etusivulla on kansikuva. Tämä näkymä on pelin Mac-versiosta.", notes: "Julkaisutiedot", noNotes: "Tästä versiosta ei ole julkaisutietoja.",
     about: "Tietoa pelistä", credits: "Aineistot ja tekijät", close: "Sulje",
     independent: "GTA26-Helsinki on itsenäinen Helsinkiin sijoittuva peli. Se ei ole sidoksissa Rockstar Gamesiin, Take-Two’hun tai pelissä kuvattuihin kohteisiin ja niiden toimijoihin.",
     extract: "Avaa ZIP-paketti ja siirrä GTA26-Helsinki.app Ohjelmat-kansioon.",
@@ -261,6 +263,14 @@ function panel(which) {
       if (!release.notes[lang].length) list.lang = "en";
       lines.forEach(line => append(list, "li", line));
     } else append(content, "p", text.noNotes);
+  } else if (which === "capture") {
+    const frame = document.createElement("img");
+    frame.alt = text.street;
+    frame.width = 1536;
+    frame.height = 864;
+    frame.src = "./malminrinne-drive.jpg";
+    content.append(frame);
+    append(content, "p", text.artwork);
   } else if (which === "about") {
     append(content, "p", text.independent);
     append(append(content, "p"), "a", text.credits).href = "./credits.html#" + lang;

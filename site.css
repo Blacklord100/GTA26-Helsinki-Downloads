@@ -1,15 +1,16 @@
 :root {
   color-scheme: dark;
-  --ink: #08131d;
-  --paper: #f8f6ec;
-  --muted: #bec2c5;
-  --light: #ffad63;
+  --ink: #08182b;
+  --paper: #fff7e2;
+  --muted: #cad7e4;
+  --light: #9adeff;
+  --red: #ff4b32;
   --gutter: 6vw;
   --nav: clamp(.94rem, 1.27vw, 1.6rem);
   --meta: clamp(.9rem, 1.26vw, 1.5rem);
-  --lead: clamp(1.09rem, 1.85vw, 2.45rem);
-  --title: max(16.5rem, min(26vw, 47svh));
-  --gap: clamp(1.35rem, 3.8svh, 3.8rem);
+  --lead: clamp(1.09rem, 1.73vw, 2.45rem);
+  --title: max(16.5rem, min(33.7vw, 59svh));
+  --gap: clamp(1rem, 2.65svh, 3.8rem);
   --button: max(3.55rem, min(4.85vw, 8.8svh));
   font-family: "Helvetica Neue", Arial, sans-serif;
   color: var(--paper);
@@ -38,44 +39,45 @@ svg { display: block; width: 1.25em; height: 1.25em; flex: none; fill: none; str
   min-height: 100svh;
   display: grid;
   grid-template-rows: auto 1fr auto;
-  padding: max(1.45rem, 6svh, env(safe-area-inset-top)) max(var(--gutter), env(safe-area-inset-right)) max(1.5rem, 4.65svh, env(safe-area-inset-bottom)) max(var(--gutter), env(safe-area-inset-left));
+  padding: max(1.2rem, 4.2svh, env(safe-area-inset-top)) max(var(--gutter), env(safe-area-inset-right)) max(1.5rem, 4.65svh, env(safe-area-inset-bottom)) max(var(--gutter), env(safe-area-inset-left));
 }
-/* Keep only the photographic part of the unmodified title frame. The
-   original lettering ends before 34%. Never reveal it at other ratios. */
+/* Keep the top of the cathedral and the full height of the title art.
+   The dark edge beneath the text matches the game's menu. */
 .scene {
   z-index: -1;
   position: absolute;
   inset: 0;
-  display: grid;
-  align-items: center;
   overflow: hidden;
   pointer-events: none;
 }
 .scene img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
-  -webkit-mask-image: linear-gradient(90deg, transparent 34%, black 41%);
-  mask-image: linear-gradient(90deg, transparent 34%, black 41%);
+  height: 100%;
+  object-fit: cover;
+  object-position: 76% top;
 }
 .scene::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgb(8 19 29 / 64%), transparent 26%, transparent 69%, rgb(8 19 29 / 90%));
+  background:
+    linear-gradient(90deg, #051325f5, #08172bdc 26%, #0a1a2e66 43%, transparent 57%),
+    linear-gradient(to top, #061326f5, transparent 30%);
 }
-@media (max-aspect-ratio: 16/9) {
-  .scene img {
-    mask-image: linear-gradient(90deg, transparent 34%, black 41%), linear-gradient(transparent, black 14% 82%, transparent);
-    mask-composite: intersect;
-  }
+@media (min-aspect-ratio: 2/1) {
+  :root { --title: 51svh; --lead: min(3.2svh, 2.4rem); --gap: 2.5svh }
+  header, nav, .languages { min-height: max(2.75rem, 4.5svh) }
+  .scene img { object-position: right; object-fit: contain; mask-image: linear-gradient(90deg,transparent calc(100% - 178svh), black calc(100% - 133svh)) }
 }
-header, nav, .languages, .location, footer, .caption, .legal, .details, #copy, #download, .panel-head {
+header, nav, .languages, footer, .caption, .legal, .details, #copy, #download, .panel-head {
   display: flex;
   align-items: center;
 }
 header, nav, .languages { min-height: max(2.75rem, 3.2vw) }
-header { justify-content: flex-end; font-weight: 600; font-size: var(--nav) }
-nav { gap: 3.1vw }
+header { justify-content: flex-start; font-weight: 600; font-size: var(--nav) }
+nav { gap: 2.4vw }
 nav button, footer button, footer a, #copy { min-height: 2.75rem; white-space: nowrap }
 .languages { gap: .45em; margin-right: -.52em }
 .languages button { position: relative; font-weight: 700; min-width: max(2.45em, 2.55rem) }
@@ -86,20 +88,8 @@ nav button, footer button, footer a, #copy { min-height: 2.75rem; white-space: n
   left: 16%;
   right: 16%;
   height: .17em;
-  background: var(--light);
+  background: var(--red);
 }
-.location {
-  position: absolute;
-  top: max(1.45rem, 6svh, env(safe-area-inset-top));
-  left: max(var(--gutter), env(safe-area-inset-left));
-  height: max(2.75rem, 3.2vw);
-  gap: 1.55em;
-  text-transform: uppercase;
-  letter-spacing: .25em;
-  font-size: max(.76rem, 1.1vw);
-  font-weight: 700;
-}
-.location svg { color: var(--light); height: 1.55em; width: 1.55em; margin: 0 -.5em 0 -.18em; stroke-width: 2.5 }
 main {
   display: flex;
   flex-direction: column;
@@ -107,17 +97,8 @@ main {
   align-items: flex-start;
   padding: var(--gap) 0;
 }
-h1 { width: var(--title); margin-left: -.18vw }
-h1 svg {
-  width: 100%;
-  height: auto;
-  fill: var(--paper);
-  stroke: none;
-  overflow: visible;
-}
-h1 text { font-family: "Helvetica Neue", "Arial Black", Impact, "DejaVu Sans", sans-serif; font-size: 148px; font-weight: 900; font-stretch: condensed }
-h1 text + text { font-size: 136px; letter-spacing: -1px }
-h1 tspan { fill: var(--light) }
+h1 { width: var(--title); margin-left: calc(var(--title) * -.05) }
+h1 img { display: block; width: 100%; height: auto }
 .intro {
   font-size: var(--lead);
   font-weight: 450;
@@ -131,23 +112,35 @@ h1 tspan { fill: var(--light) }
 #download {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: .85em;
+  justify-content: flex-start;
+  gap: .66em;
   vertical-align: top;
   min-height: var(--button);
   max-width: 100%;
-  padding: .5em 1.65em;
-  border-radius: .34em;
-  background: var(--light);
-  color: #0c1114;
+  padding: .51em 5.35em .51em 1.16em;
+  color: white;
+  position: relative;
+  isolation: isolate;
+  margin-left: -.18em;
   font-weight: 700;
   letter-spacing: -.008em;
 }
-#download svg { width: 1.35em; height: 1.35em; stroke-width: 2.45 }
-#download:hover, #retry:hover { background-color: #ffc184; color: var(--ink) }
-#download:focus-visible { outline: 3px solid var(--ink); outline-offset: -6px }
-.action { display: grid; gap: .12em; line-height: 1.1 }
-#compatibility { font-weight: 500; font-size: max(.76rem, .595em); line-height: 1.25; letter-spacing: .01em }
+#download::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #ab111889 0% 64%, transparent 82%), url("./sea_aster.svg") center/100% 100% no-repeat, #f7402d;
+  clip-path: polygon(1.75% 0,100% 0,98.25% 100%,0 100%);
+  transition: filter .16s ease, transform .16s ease;
+}
+#download svg { width: 1.25em; height: 1.25em; stroke-width: 2.2 }
+#download:hover { color: white }
+#download:hover::before { filter: brightness(1.07); transform: translateX(.2em) }
+#retry:hover { background-color: var(--paper); color: var(--ink) }
+#download:focus-visible { outline: 3px solid white; outline-offset: 3px }
+.action { white-space: nowrap; flex: none; display: grid; gap: .12em; line-height: 1.1 }
+#compatibility { font-weight: 550; font-size: max(.75rem, .567em); line-height: 1.25; letter-spacing: .01em }
 #signing { font-size: max(.78rem, calc(var(--meta) * .9)); color: var(--muted); line-height: 1.3; letter-spacing: .01em }
 .details { font-size: var(--meta); letter-spacing: .025em; gap: 1.82em; min-height: max(2.75rem, 3.8vw); margin-top: .8svh; font-variant-numeric: tabular-nums }
 #bytes { position: relative }
@@ -179,11 +172,13 @@ dialog {
   border: 1px solid #53606a;
   border-radius: .75rem;
   padding: 0;
-  background: #101f2a;
+  background: #0c2036;
   color: var(--paper);
   overscroll-behavior: contain;
   box-shadow: 0 1.25rem 5rem #0005;
 }
+dialog[data-active="capture"] { width: min(94vw, max(35rem, calc(153svh - 18.5rem)), 84rem) }
+#content img { display: block; width: 100%; height: auto; margin: 0 0 .85rem }
 dialog::backdrop { background: rgb(1 7 11 / 75%) }
 html:has(dialog[open]) { overflow: hidden }
 .panel { padding: clamp(1.25rem, 4vw, 2rem); font-size: 1.025rem; line-height: 1.52 }
@@ -202,10 +197,17 @@ li::marker { color: var(--light) }
 .panel p, li { overflow-wrap: anywhere }
 
 @media (min-width: 761px) and (max-width: 950px) {
-  :root { --gutter: 4.5vw; --nav: .9rem; --lead: 1.03rem; --meta: .82rem; --title: 30vw; --button: 3rem }
-  .location { font-size: .72rem; gap: 1em }
+  :root { --gutter: 4.5vw; --nav: .9rem; --lead: 1.03rem; --meta: .82rem; --title: 33vw; --button: 3rem }
   .legal { left: 53%; gap: 1.05em }
   .intro { width: 15em }
+}
+@media (min-width: 761px) and (max-height: 650px) and (orientation: landscape) {
+  :root { --gap: 2.1svh; --title: 50svh; --lead: clamp(1rem, 3svh, 1.16rem) }
+  .page { padding-block: 1.5svh 1.3svh }
+  .intro { width: 17em }
+  footer { padding-top: 0; min-height: 2.75rem }
+  #download { min-height: 3rem; padding-right: 5.95em }
+  #files { min-height: 0 }
 }
 @media (max-width: 760px), (max-aspect-ratio: 1/1) {
   :root {
@@ -226,46 +228,44 @@ li::marker { color: var(--light) }
   footer { grid-row: 4 }
   .scene {
     grid-row: 1 / 3;
-    inset: calc(-1 * var(--top)) 0 -3.8rem;
-    display: block;
+    inset: 0 0 -3rem;
   }
   .scene img {
-    width: 164%;
-    height: calc(100% - 4.6rem);
-    max-height: 92.25vw;
-    position: absolute;
-    bottom: 2.8rem;
+    width: 100%;
+    height: calc(100% - 2.45rem);
+    top: 2.45rem;
     object-fit: cover;
-    object-position: 100% 66%;
-    transform: translateX(-34.2%);
-    -webkit-mask-image: linear-gradient(transparent, black 16%);
-    mask-image: linear-gradient(transparent, black 16%);
+    object-position: 82% 7%;
+    mask-image: linear-gradient(transparent, black 6%, black 70%, transparent);
   }
-  .scene::after { background: linear-gradient(var(--ink) 1.9rem, transparent 30%, transparent 72%, var(--ink) 96%) }
+  .scene::after { background: linear-gradient(to right, #08182b70, transparent 35%) }
   header, nav { justify-content: space-between; width: 100% }
   nav { gap: 1em }
   .languages { gap: .15em; margin-right: -.55em }
   .languages button { min-width: 2.27em }
   .languages button[aria-pressed="true"]::after { bottom: .45em }
   main { grid-row: 3; padding: 0 0 var(--gap); width: min(100%, 30rem); margin: 0 auto; align-self: center }
-  .location { position: static; height: auto; font-size: clamp(.66rem, 2.68vw, .85rem); margin-bottom: var(--gap) }
-  .location svg { height: 1.4em; width: 1.4em }
-  h1 { margin-left: -.3vw }
+  h1 { margin-top: -.56rem }
   .intro { margin: var(--gap) 0 calc(var(--gap) * 1.35); width: 100%; text-wrap: balance; max-width: 19em }
   #files, #download { width: 100% }
-  #download { font-size: clamp(1.09rem, 5vw, 1.46rem) }
-  #download { gap: .85em; padding-inline: .5em }
+  #download { font-size: clamp(1.06rem, 4.6vw, 1.46rem) }
+  #download { gap: .7em; padding-inline: 5.5% 25%; margin-left: 0 }
   .details { gap: 1.5em; margin-top: .65svh }
   footer { padding-top: .3rem; flex-wrap: wrap; font-size: clamp(.74rem, 3.14vw, .94rem); width: min(100%, 30rem); margin-inline: auto }
   .legal { position: static; transform: none; width: 100%; gap: 1.65em; order: 1; justify-content: center; color: var(--muted) }
   .caption { gap: .45em }
   .out { margin: 0 .7em 0 .3em }
 }
+@media (max-width: 400px) {
+  #download { gap: .45em; padding-inline: 5% 22% }
+  #compatibility { font-size: .705rem; letter-spacing: 0 }
+}
 @media (max-width: 375px) {
   :root { --gutter: 5vw }
   .caption svg, .out { display: none }
   time { margin-left: .65em }
-  #download { font-size: 1rem }
+  #download { font-size: .99rem }
+  #compatibility { font-size: .66rem; letter-spacing: 0 }
   .languages button { min-width: 2em }
   nav { gap: .5em }
 }
@@ -276,16 +276,16 @@ li::marker { color: var(--light) }
 }
 @media (max-height: 510px) and (orientation: landscape), (max-width: 760px) and (orientation: landscape) {
   :root { --title: 11.6rem; --button: 2.75rem; --nav: .83rem; --meta: .81rem; --lead: .95rem; --gap: .68rem }
-  .page { grid-template-rows: auto 1fr auto; padding-block: .35rem; padding-inline: 5vw }
+  .page { grid-template-rows: auto 1fr auto; padding-block: .15rem; padding-inline: 5vw }
   main, header, .scene, footer { grid-row: auto }
-  .scene { inset: 0; height: 100%; display: grid; align-items: center }
-  .scene img { width: 100%; height: auto; position: static; transform: none; mask-image: linear-gradient(90deg, transparent 34%, black 47%) }
-  .scene::after { background: linear-gradient(to bottom, var(--ink), transparent 35% 63%, var(--ink)), linear-gradient(to right, var(--ink) 33%, transparent 66%) }
+  .scene { inset: 0; height: 100% }
+  .scene img { width: 100%; height: 100%; top: 0; object-position: 80% top; mask-image: none }
+  .scene::after { background: linear-gradient(to top, var(--ink), transparent 34%), linear-gradient(to right, var(--ink) 24%, transparent 65%) }
+  h1 { margin-top: 0 }
   main { margin: 0; padding: .45rem 0 0 }
-  .location { display: none }
   .intro { width: 18em; line-height: 1.25 }
   #files, #download { width: auto; font-size: 1rem }
-  #download { padding: .28rem 1rem }
+  #download { padding: .28rem 5.4em .28rem 1rem }
   #signing { line-height: 1.15 }
   #copy, .details { min-height: 2rem }
   .details { margin-top: .1rem }
