@@ -11,9 +11,12 @@
 body { margin: 0 }
 article { margin: auto; width: min(45rem, 88vw); padding: 2rem 0 4rem }
 #fi:not(:target), #fi:target ~ #en { display: none }
-nav { display: flex; justify-content: space-between; gap: .75rem; align-items: baseline }
+nav { display: flex; justify-content: space-between; gap: .75rem; align-items: center }
 nav a:first-child, .back { font-weight: 650; color: #fff7e2; text-decoration: none }
-nav span, a { color: var(--sky) }
+nav a:first-child { display: inline-flex; gap: .55rem; align-items: center }
+nav a:first-child img { width: clamp(6.75rem, 27vw, 8rem); height: auto }
+nav a:first-child span { font-size: 1.3rem }
+a { color: var(--sky) }
 a { text-underline-offset: .2em; text-decoration-thickness: .075em }
 a:hover { color: white; text-decoration: underline }
 a:focus-visible { outline: 3px solid var(--sky); outline-offset: .25rem }

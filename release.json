@@ -1,61 +1,41 @@
 {
   "title": "GTA26-Helsinki",
-  "version": "1.1.263",
-  "revision": "b21e2cd89ac9076a15aa847f0b7ffb8ff4b7bcc4",
-  "released": "2026-12-19",
+  "version": "1.1.519",
+  "revision": "40090bf71f731d246f9aab7902e871f6f5339f73",
+  "released": "2026-12-20",
   "notes": [
-    "Press ? or F1 for the in-game controls. Solo play pauses while you read. Your room stays connected in multiplayer.",
-    "Cars can push a queue forward. When a crash sends another car into a bench, a pedestrian or a shop window, that impact travels down the line.",
-    "Use the same game version on every Mac. Press I to start or join a room with a six-digit code. Friends appear on the minimap.",
-    "To share your voice, enable push-to-talk and test your microphone in the room menu. Hold Q within 25 metres of another player.",
-    "Jump with Space. Ride a bike with Z. Press F beside a stopped car to drive or ride together. Press V to recover near a road.",
-    "Block line 9 and press R at an open door to board. F takes the cab. Shift + F chooses the tram when a car is close.",
-    "On city streets, press 1 for fists, 2 or 3 for pistols. Aim with K, fire with J and reload with R.",
-    "Press Y to talk with passersby. F7 switches between voices and subtitles only.",
-    "Signed patches download during solo play. Launch again to apply them. F8 shows the current version."
+    "Explore Helsinki from the new Senate Square title screen. Press Esc to pause solo play, change settings or open the map.",
+    "Existing players get the new menu by update. For the new Dock icon, launch artwork and more precompiled graphics, replace the app with this ZIP. Your saves are stored separately.",
+    "Street tiles load more efficiently while you drive. Changes to traffic, clothing and wheel rendering keep the existing graphics settings.",
+    "Press F beside a stopped car to drive it or ride together. Each car has its own gauges and top speed. The coupé reaches 250 km/h.",
+    "Press Z to borrow a bike. Ride the metro or board tram 9 at an open door with R. Shift + F takes the tram cab.",
+    "Visit the shops on Vaasankatu and in Itis. Talk to passersby with Y. F7 switches spoken replies on and off.",
+    "Choose Online or press I to host or join a room on the same local network. Up to 20 players can use one six-digit code. Friends appear on the minimap.",
+    "Test your mic in the room menu. With push-to-talk enabled, hold Q to speak to players within 25 metres.",
+    "Press Space to jump, 1 for fists or 2 and 3 for pistols. Aim with K, fire with J and reload with R.",
+    "Signed updates download during solo play. Press F8 to check for updates. Relaunch the game to apply them."
   ],
   "notesFi": [
-    "Avaa peliohjeet kysymysmerkillä tai F1-näppäimellä. Yksinpeli pysähtyy lukemisen ajaksi. Moninpelissä yhteys huoneeseen säilyy.",
-    "Autolla voi työntää jonoa eteenpäin. Törmäyksessä liikkeelle sysätty auto voi osua penkkiin, jalankulkijaan tai näyteikkunaan.",
-    "Käyttäkää samaa peliversiota kaikilla Maceilla. Avaa huonevalikko I-näppäimellä. Liittymiseen tarvitaan kuusinumeroinen koodi. Kaverit näkyvät pienoiskartalla.",
-    "Ota puhe käyttöön ja testaa mikrofoni huonevalikossa. Pidä Q pohjassa puhuaksesi enintään 25 metrin päässä oleville pelaajille.",
-    "Hyppää välilyönnillä. Nouse pyörän selkään Z-näppäimellä. Pysähtyneen auton vieressä F vie rattiin tai kyytiin. V palauttaa auton läheiselle tielle.",
-    "Pysäytä ysin ratikka ja nouse kyytiin avoimesta ovesta painamalla R. F vie ohjaamoon. Jos vieressä on auto, valitse ratikka painamalla Vaihto + F.",
-    "Kaupungilla 1 vaihtaa nyrkkeihin, 2 ja 3 valitsevat pistoolin. Tähtää K-näppäimellä, ammu J-näppäimellä ja lataa R-näppäimellä.",
-    "Juttele ohikulkijoiden kanssa Y-näppäimellä. F7 vaihtaa puheäänet pelkkään tekstitykseen ja takaisin.",
-    "Allekirjoitetut päivitykset latautuvat yksinpelissä. Käynnistä peli uudelleen, niin ne tulevat käyttöön. F8 näyttää pelin version."
+    "Aloita peli Senaatintorin uudesta aloitusvalikosta. Esc keskeyttää yksinpelin ja avaa valikon, josta pääset asetuksiin tai kartalle.",
+    "Uusi valikko tulee päivityksen mukana. Jos haluat myös uuden Dock-kuvakkeen, käynnistyskuvan ja lisää valmiiksi käännettyjä grafiikkaohjelmia, korvaa sovellus tällä ZIP-paketilla. Tallennukset säilyvät erikseen.",
+    "Kaupunkinäkymä latautuu tehokkaammin ajon aikana. Liikenteen ja vaatteiden simulointia sekä renkaiden piirtoa on optimoitu muuttamatta grafiikka-asetuksia.",
+    "Paina F pysähtyneen auton vieressä päästäksesi rattiin tai kyytiin. Autoissa on omat mittaristot ja huippunopeudet. Coupé kulkee 250 km/h.",
+    "Lainaa pyörä painamalla Z. Kulje metrolla tai nouse ysin ratikkaan painamalla R avoimella ovella. Vaihto + F vie ratikan ohjaamoon.",
+    "Käy Vaasankadun ja Itiksen liikkeissä. Juttele ohikulkijoiden kanssa painamalla Y. F7 kytkee puheäänet päälle tai pois.",
+    "Valitse Online tai paina I, niin voit luoda pelihuoneen tai liittyä peliin samassa lähiverkossa. Kuusinumeroisella koodilla samaan peliin pääsee jopa 20 pelaajaa. Kaverit näkyvät pienoiskartalla.",
+    "Testaa mikrofoni huonevalikossa. Kun puhe on käytössä, pidä Q pohjassa puhuaksesi enintään 25 metrin päässä oleville pelaajille.",
+    "Hyppää välilyönnillä. Valitse nyrkit näppäimellä 1 tai pistooli näppäimellä 2 tai 3. Tähtää K-näppäimellä, ammu J-näppäimellä ja lataa R-näppäimellä.",
+    "Allekirjoitetut päivitykset latautuvat yksinpelissä. Tarkista päivitykset painamalla F8. Ota ne käyttöön käynnistämällä peli uudelleen."
   ],
   "macOSSigned": true,
-  "macOSNotarized": false,
+  "macOSNotarized": true,
   "downloads": [
     {
       "platform": "macos",
       "name": "GTA26-Helsinki-macOS.zip",
-      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.263/GTA26-Helsinki-macOS.zip",
-      "bytes": 1776102544,
-      "sha256": "20739c598976308b01ad4abec2f0ee901b277172a729c86eb895f1fe8f05bb8b"
+      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.519/GTA26-Helsinki-macOS.zip",
+      "bytes": 1996518404,
+      "sha256": "6172e270857fc9fd0de37ad6d8a17e822ce4bc3910b1ded77e71f3b1a92ede1d"
     }
-  ],
-  "patch": {
-    "version": "1.1.519",
-    "from": "1.1.263",
-    "released": "2026-12-20",
-    "bytes": 71157788,
-    "notes": [
-      "Explore the city from a new Senate Square title screen. Press Esc to pause solo play, change settings or open the map.",
-      "The patch brings the menu to older Mac apps. An older app keeps its existing Dock icon and launch picture. It may spend longer preparing graphics on first launch.",
-      "Keep the car you pick, including its body, paint and gauges. The coupé can reach 250 km/h in solo play and updated local rooms.",
-      "Bike and metro transfers keep the previous view visible while new streets load. A destination gets priority during a second map jump.",
-      "Visit Marimekko Esplanadi and Happy Hand on Helsinginkatu. Try on jeans or ask about the price. Hear new music on Vaasankatu.",
-      "Traffic, terrain, cloth and wheel rendering do less work without reducing the chosen graphics settings."
-    ],
-    "notesFi": [
-      "Aloita Senaatintorin uudesta päävalikosta. Esc keskeyttää yksinpelin ja avaa asetukset ja kartan.",
-      "Päivitys tuo uuden valikon myös aiemmin asennettuun peliin. Vanhan Mac-sovelluksen Dock-kuvake ja käynnistyskuva säilyvät. Grafiikan valmistelu voi kestää ensimmäisellä käynnistyskerralla tavallista kauemmin.",
-      "Saat käyttöösi valitsemasi auton omine väreineen ja mittareineen. Coupén huippunopeus on 250 km/h yksinpelissä ja päivitetyissä lähiverkkopeleissä.",
-      "Edellinen näkymä pysyy ruudulla pyörän ja metron siirtymissä, kunnes uudet kadut ovat valmiina. Uusi kohde saa etusijan, jos vaihdat sitä latauksen aikana.",
-      "Käy Marimekon Esplanadin myymälässä ja Helsinginkadun Happy Handissa. Sovita farkkuja tai kysy hintaa. Kuuntele uutta musiikkia Vaasankadulla.",
-      "Liikenteen, maaston, kankaiden ja pyörien käsittely kuormittaa konetta vähemmän. Grafiikka-asetukset säilyvät ennallaan."
-    ]
-  }
+  ]
 }
