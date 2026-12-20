@@ -37,25 +37,23 @@
     }
   ],
   "patch": {
-    "version": "1.1.407",
+    "version": "1.1.421",
     "from": "1.1.263",
     "released": "2026-12-20",
-    "bytes": 41842660,
+    "bytes": 42350528,
     "notes": [
-      "Meet seven recurring residents on the walk from Itäkeskus metro to Stoa and Puhos. Press Y to hear stories on both levels of the arcade.",
-      "Enter Itis directly from Tallinnanaukio. Follow the shorter indoor route into Kauppahalli for Little Saigon. When a friend is shopping, their map pin guides you towards a useful entrance and shows their floor.",
-      "Drive from Kamppi past Forum, Stockmann and Market Square. The Uspenski parking court now has two connected levels, and the ramp no longer stops the car in a hidden dip.",
-      "Watch tyre tracks build up in the sand, right down to the wet edge. Six Helsinki beaches now have surveyed sand boundaries. At Aurinkolahti you can drive into the shallows and reverse out.",
-      "Walk slowly, turn or break into a run. Feet stay closer to their planted positions as your shoulders move with each step.",
-      "Use the same street destination as a friend. When there’s room, you arrive beside each other and can get straight into the same car with F."
+      "Pick a Friday start on foot with Shift + O or F5. Try Kurvi at 10:30 and again at 23:45. The clock changes services and nearby conversations while keeping your place and route.",
+      "Host a room at 10:30 in November or choose one of three other starts. O shows the shared street clock. Late arrivals and reconnects catch up with the host.",
+      "Visit Helsinginkatu 19. Look in the Alkovi gallery window, try Happy Hand and order a meat pie at the kiosk. On Friday from 10 to 13 you can collect a bag at Hurstin apu and open it with B.",
+      "Ride both ways on the Eteläesplanadi cycle path. Follow the small cycle signals through crossings or drive along either eastbound car lane.",
+      "Look up at dusk. Shop windows, office floors and apartments have different interiors and lights. Watch the feet of people crossing a kerb, too."
     ],
     "notesFi": [
-      "Tapaa seitsemän tuttua kasvoa matkalla Itäkeskuksen metroasemalta Stoaan ja Puhokselle. Paina Y, niin kuulet tarinoita ostoskeskuksen molemmissa kerroksissa.",
-      "Astu Itikseen suoraan Tallinnanaukiolta. Seuraa lyhyempää reittiä Kauppahallin Little Saigoniin. Kun kaveri on kaupoilla, kartta näyttää kerroksen ja sopivan sisäänkäynnin.",
-      "Aja Kampista Forumin ja Stockmannin ohi Kauppatorille. Uspenskin katedraalin pysäköintialueen kahden tason välinen luiska on korjattu. Auto ei enää juutu kuoppaan.",
-      "Renkaanjäljet näkyvät hiekassa vesirajaan asti. Kuudella Helsingin uimarannalla hiekan rajat on tarkistettu ilmakuvista. Aurinkolahdessa voit ajaa rantaveteen ja peruuttaa takaisin.",
-      "Kävele hitaasti, käänny tai lähde juoksuun. Jalat luistavat vähemmän, ja hartiat myötäilevät askelia.",
-      "Valitse kartalta sama kohde kuin kaverisi. Jos kadulla on tilaa, päädytte vierekkäin. Samaan autoon pääsette painamalla F."
+      "Valitse perjantain aloitusaika kadulla painamalla Shift + O tai F5. Käy Kurvissa klo 10.30 ja uudestaan klo 23.45. Kellonaika vaikuttaa palveluihin ja keskusteluihin. Sijainti ja reitti säilyvät.",
+      "Voit aloittaa yhteispelin marraskuussa klo 10.30 tai valita kolmesta muusta ajasta. O näyttää yhteisen kellonajan. Myös myöhemmin liittyvät ja yhteyden menettäneet pääsevät samaan aikaan muiden kanssa.",
+      "Käy osoitteessa Helsinginkatu 19. Tutki Alkovin näyteikkunaa, poikkea Happy Handissa ja tilaa kioskilta lihapiirakka. Perjantaina klo 10–13 voit hakea ruokakassin Hurstin avusta ja avata sen B-näppäimellä.",
+      "Aja Eteläesplanadin kaksisuuntaista pyörätietä ja seuraa pyöräliikenteen omia valoja. Autolla voit valita kumman tahansa itään vievistä kaistoista.",
+      "Katso hämärällä ylös. Näyteikkunoiden, toimistojen ja asuntojen takana näkyy erilaisia huoneita ja valoja. Jalankulkijoiden jalat osuvat nyt paremmin reunakiveen."
     ]
   }
 }
