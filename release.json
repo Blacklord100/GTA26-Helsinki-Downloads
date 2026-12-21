@@ -1,35 +1,23 @@
 {
   "title": "GTA26-Helsinki",
-  "version": "1.1.861",
-  "revision": "8a1b4aea45fce1612dcf75e6ebf0e4ef46219ed9",
+  "version": "1.1.947",
+  "revision": "0ecd8402ca5f67d34bdbd5c3cc7acc5e52425fde",
   "released": "2026-12-21",
   "notes": [
-    "Jump or fall into the Baltic, Kuusijärvi, Lake Bodom or the Vantaa River and swim back. Try the three arches under Pitkäsilta. E or Space pulls you up a low edge. V returns you to shore. Swimmers in your room leave separate ripples.",
-    "If your car sinks in the Baltic, press F to swim out. Passengers can press F during the plunge and leave as soon as the car slows. Everyone surfaces automatically if nobody presses F. Ride a city bike off a quay and the bike stays ashore with the hire still active.",
-    "Swim at Allas, take a sea dip at Löyly or visit Yrjönkatu. U changes swimwear or selects a towel. E uses a ladder or a bench. On the bench, B changes the view and Space adds steam. For the water controls, press F1 and then 5.",
-    "Listen for conversations and warnings in Finnish. Some people wave you off, others stop for a chat. Oncoming cars can make pedestrians hesitate, sidestep or jump clear. After a crash, people can freeze, shout, run for cover or find a way around a stopped car to check on someone.",
-    "Try the Helsinki Cathedral steps from Senate Square. Stop halfway up, restart on the slope, or reverse back down. At Hakaniemensilta the quay now passes under the southern end of the bridge.",
-    "Enter Kirjatalo at Pohjoisesplanadi 39 or Keskuskatu 1. Browse the bookstore, go upstairs to Café Aalto and order at the counter.",
-    "Drive through Pasila on Veturitie. Ride under Itäväylä in Herttoniemi or try the repaired underpasses on Pihlajamäentie and Yhdyskunnantie. The cycleways and footpaths stay clear below the road decks.",
-    "Walk from Kurvi to Vaasanpuistikko. Visit the street-level metro entrances and watch where people take shelter at the Helsinginkatu and Hämeentie stops.",
-    "Press F beside a stopped car, then B for the driver’s view. The game prepares the cockpit, mirror views and steering wheel earlier. Ultra retains its resolution, effects and frame rate settings.",
-    "Shopfronts around Kamppi and A Bloc in Otaniemi load from prepared meshes. Fixes a Mac crash when signs loaded during a visit or a fast trip across town.",
-    "Look at how pedestrians swing their arms, hold a phone or a cup, and wear a pack as they move. Hair and collars now follow the shoulders more closely.",
-    "On Mac, F8 checks for updates. Reopen the game after the download finishes. The complete Mac ZIP includes the latest precompiled graphics. Use the same game version on all Macs in a local room."
+    "Walk into the water at 62 beaches around Helsinki, Espoo and Vantaa. Climb out at a low jetty or use a ladder at Matinkylä, Oittaa or Kuusijärvi. If a car or bike sinks in a lake, swim back to shore.",
+    "At Matinkylä, press E at the green or pink changing room to use your wristband. U switches swimwear or selects a towel. Press E at either door after the dip to put your street clothes back on. Friends in the room see the change.",
+    "Look for bathers taking a dip, friends reacting to sauna steam and walkers signalling when they want space. Swimming, seated poses, wet hair and shoulder movements have been revised.",
+    "Explore the changing huts on Pihlajasaari, steps down to the cove on Kuninkaansaari, and wooded shores at Kallahdenniemi and Siikajärvi. Arriving on foot at either island no longer summons a car.",
+    "Drive the upper and lower roads at Ratapihantie and through the Vihdintie tunnels. The new road surfaces also cover Kivihaka, Tupasaarentie and Pihlajamäentie.",
+    "The full Mac download includes precompiled glass materials to reduce pauses on the first visit to the harbour. The patch also improves walking and swimming accuracy far from the city centre."
   ],
   "notesFi": [
-    "Hyppää tai putoa mereen, Kuusijärveen, Bodominjärveen tai Vantaanjokeen ja ui takaisin. Kokeile Pitkänsillan kolmea holvia. Paina E tai välilyöntiä noustaksesi matalalle rannalle. V palauttaa rantaan. Verkossa jokaisesta uimarista jää oma vana.",
-    "Jos auto uppoaa mereen, paina F ja ui ulos. Matkustaja voi painaa F jo veteen pudotessa ja pääsee ulos heti auton hidastuttua. Jos kukaan ei paina F, kaikki nousevat pintaan automaattisesti. Jos ajat mereen kaupunkipyörällä, pyörä jää rantaan ja vuokraus jatkuu.",
-    "Ui Allas Poolissa, pulahda Löylystä mereen tai käy Yrjönkadun uimahallissa. Vaihda uima-asua tai kietoudu pyyhkeeseen painamalla U. Käytä tikkaita tai istu lauteille painamalla E. Lauteilla B vaihtaa kuvakulmaa ja välilyönti heittää löylyä. Avaa uintiohjeet painamalla ensin F1 ja sitten 5.",
-    "Kuuntele ohikulkijoiden keskusteluja ja varoituksia suomeksi. Osa jatkaa matkaa, osa pysähtyy juttelemaan. Auton lähestyessä jalankulkija voi epäröidä, väistää tai hypätä sivuun. Kolaripaikalla joku jähmettyy, toinen huutaa tai juoksee suojaan. Joku voi kiertää pysähtyneen auton ja mennä loukkaantuneen luo.",
-    "Kokeile ajaa Senaatintorilta Tuomiokirkon portaita ylös. Pysähdy kesken nousun, lähde uudestaan liikkeelle tai peruuta alas. Hakaniemensillan eteläpään alta pääsee nyt kulkemaan rantaa pitkin.",
-    "Astu Kirjataloon osoitteesta Pohjoisesplanadi 39 tai Keskuskatu 1. Tutustu kirjakauppaan, nouse yläkertaan Café Aaltoon ja tilaa tiskiltä.",
-    "Aja Pasilan läpi Veturitietä. Pyöräile Itäväylän alitse Herttoniemessä tai kokeile Pihlajamäentien ja Yhdyskunnantien korjattuja alikulkuja. Pyörätiet ja jalkakäytävät jatkuvat siltojen alla.",
-    "Kävele Kurvista Vaasanpuistikkoon. Kokeile metron sisäänkäyntejä katutasossa ja seuraa, miten ihmiset hakeutuvat suojaan Helsinginkadun ja Hämeentien pysäkeillä.",
-    "Nouse pysähtyneeseen autoon F-näppäimellä ja vaihda kuljettajan näkymään B-näppäimellä. Ohjaamo, peilit ja ratti valmistellaan aiemmin. Ultra-tilan tarkkuus, tehosteet ja kuvataajuusasetukset säilyvät ennallaan.",
-    "Kampin ja Otaniemen A Blocin näyteikkunat latautuvat valmiista malleista. Korjasimme Macissa ilmenneen kaatumisen, joka saattoi sattua liikekylttien latautuessa tai pikamatkan aikana.",
-    "Katso, miten jalankulkijat liikuttavat käsiään, pitelevät puhelinta tai kuppia ja kantavat reppua. Hiukset ja kaulukset seuraavat tarkemmin hartioiden liikettä.",
-    "Tarkista päivitykset F8-näppäimellä. Käynnistä peli uudelleen latauksen jälkeen. Uusin Macin ZIP-paketti sisältää myös valmiiksi käännetyt grafiikkaohjelmat. Käyttäkää lähiverkkopelissä samaa peliversiota kaikilla Maceilla."
+    "Kahlaa veteen 62 uimarannalla Helsingissä, Espoossa ja Vantaalla. Nouse vedestä matalalle laiturille tai käytä uimaportaita Matinkylässä, Oittaalla tai Kuusijärvellä. Jos auto tai pyörä uppoaa järveen, voit uida rantaan.",
+    "Näytä ranneketta painamalla E Matinkylän vihreän tai vaaleanpunaisen pukuhuoneen ovella. Vaihda uima-asua tai valitse pyyhe U-näppäimellä. Saat omat vaatteet takaisin painamalla E kummalla tahansa ovella. Myös muut pelaajat näkevät asun vaihdon.",
+    "Rannalla käydään uimassa, saunassa reagoidaan löylyyn ja ohikulkijat voivat viittoa haluavansa olla rauhassa. Uimaliikkeitä, istuma-asentoja, märkiä hiuksia ja hartioiden liikettä on tarkennettu.",
+    "Tutustu Pihlajasaaren uimakoppeihin, Kuninkaansaaren poukamaan johtaviin portaisiin sekä Kallahdenniemen ja Siikajärven rantametsiin. Auto ei enää ilmesty viereesi, kun saavut jompaankumpaan saareen jalan.",
+    "Aja Ratapihantien risteyksen molemmilla tasoilla ja Vihdintien tunneleissa. Tienpintoja on korjattu myös Kivihaassa, Tupasaarentiellä ja Pihlajamäentiellä.",
+    "Mac-pelin täysversiossa lasipintojen varjostimet on käännetty valmiiksi, mikä vähentää nykimistä ensimmäisellä satamakäynnillä. Myös päivitys tarkentaa kävelyä ja uintia kaukana keskustasta."
   ],
   "macOSSigned": true,
   "macOSNotarized": true,
@@ -37,9 +25,9 @@
     {
       "platform": "macos",
       "name": "GTA26-Helsinki-macOS.zip",
-      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.861/GTA26-Helsinki-macOS.zip",
-      "bytes": 2070822795,
-      "sha256": "dd39e75e3c052e36fbb4df501fdf91f675a30870c8971dcb04acb787f095c0d1"
+      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.947/GTA26-Helsinki-macOS.zip",
+      "bytes": 2078418219,
+      "sha256": "3319277fc36f71fdaa438f4060536f1f0806498db5c811034adb88d15dff8d90"
     }
   ]
 }
