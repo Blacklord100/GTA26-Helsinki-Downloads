@@ -1,31 +1,35 @@
 {
   "title": "GTA26-Helsinki",
-  "version": "1.1.519",
-  "revision": "40090bf71f731d246f9aab7902e871f6f5339f73",
-  "released": "2026-12-20",
+  "version": "1.1.861",
+  "revision": "8a1b4aea45fce1612dcf75e6ebf0e4ef46219ed9",
+  "released": "2026-12-21",
   "notes": [
-    "Explore Helsinki from the new Senate Square title screen. Press Esc to pause solo play, change settings or open the map.",
-    "Existing players get the new menu by update. For the new Dock icon, launch artwork and more precompiled graphics, replace the app with this ZIP. Your saves are stored separately.",
-    "Street tiles load more efficiently while you drive. Changes to traffic, clothing and wheel rendering keep the existing graphics settings.",
-    "Press F beside a stopped car to drive it or ride together. Each car has its own gauges and top speed. The coupé reaches 250 km/h.",
-    "Press Z to borrow a bike. Ride the metro or board tram 9 at an open door with R. Shift + F takes the tram cab.",
-    "Visit the shops on Vaasankatu and in Itis. Talk to passersby with Y. F7 switches spoken replies on and off.",
-    "Choose Online or press I to host or join a room on the same local network. Up to 20 players can use one six-digit code. Friends appear on the minimap.",
-    "Test your mic in the room menu. With push-to-talk enabled, hold Q to speak to players within 25 metres.",
-    "Press Space to jump, 1 for fists or 2 and 3 for pistols. Aim with K, fire with J and reload with R.",
-    "Signed updates download during solo play. Press F8 to check for updates. Relaunch the game to apply them."
+    "Jump or fall into the Baltic, Kuusijärvi, Lake Bodom or the Vantaa River and swim back. Try the three arches under Pitkäsilta. E or Space pulls you up a low edge. V returns you to shore. Swimmers in your room leave separate ripples.",
+    "If your car sinks in the Baltic, press F to swim out. Passengers can press F during the plunge and leave as soon as the car slows. Everyone surfaces automatically if nobody presses F. Ride a city bike off a quay and the bike stays ashore with the hire still active.",
+    "Swim at Allas, take a sea dip at Löyly or visit Yrjönkatu. U changes swimwear or selects a towel. E uses a ladder or a bench. On the bench, B changes the view and Space adds steam. For the water controls, press F1 and then 5.",
+    "Listen for conversations and warnings in Finnish. Some people wave you off, others stop for a chat. Oncoming cars can make pedestrians hesitate, sidestep or jump clear. After a crash, people can freeze, shout, run for cover or find a way around a stopped car to check on someone.",
+    "Try the Helsinki Cathedral steps from Senate Square. Stop halfway up, restart on the slope, or reverse back down. At Hakaniemensilta the quay now passes under the southern end of the bridge.",
+    "Enter Kirjatalo at Pohjoisesplanadi 39 or Keskuskatu 1. Browse the bookstore, go upstairs to Café Aalto and order at the counter.",
+    "Drive through Pasila on Veturitie. Ride under Itäväylä in Herttoniemi or try the repaired underpasses on Pihlajamäentie and Yhdyskunnantie. The cycleways and footpaths stay clear below the road decks.",
+    "Walk from Kurvi to Vaasanpuistikko. Visit the street-level metro entrances and watch where people take shelter at the Helsinginkatu and Hämeentie stops.",
+    "Press F beside a stopped car, then B for the driver’s view. The game prepares the cockpit, mirror views and steering wheel earlier. Ultra retains its resolution, effects and frame rate settings.",
+    "Shopfronts around Kamppi and A Bloc in Otaniemi load from prepared meshes. Fixes a Mac crash when signs loaded during a visit or a fast trip across town.",
+    "Look at how pedestrians swing their arms, hold a phone or a cup, and wear a pack as they move. Hair and collars now follow the shoulders more closely.",
+    "On Mac, F8 checks for updates. Reopen the game after the download finishes. The complete Mac ZIP includes the latest precompiled graphics. Use the same game version on all Macs in a local room."
   ],
   "notesFi": [
-    "Aloita peli Senaatintorin uudesta aloitusvalikosta. Esc keskeyttää yksinpelin ja avaa valikon, josta pääset asetuksiin tai kartalle.",
-    "Uusi valikko tulee päivityksen mukana. Jos haluat myös uuden Dock-kuvakkeen, käynnistyskuvan ja lisää valmiiksi käännettyjä grafiikkaohjelmia, korvaa sovellus tällä ZIP-paketilla. Tallennukset säilyvät erikseen.",
-    "Kaupunkinäkymä latautuu tehokkaammin ajon aikana. Liikenteen ja vaatteiden simulointia sekä renkaiden piirtoa on optimoitu muuttamatta grafiikka-asetuksia.",
-    "Paina F pysähtyneen auton vieressä päästäksesi rattiin tai kyytiin. Autoissa on omat mittaristot ja huippunopeudet. Coupé kulkee 250 km/h.",
-    "Lainaa pyörä painamalla Z. Kulje metrolla tai nouse ysin ratikkaan painamalla R avoimella ovella. Vaihto + F vie ratikan ohjaamoon.",
-    "Käy Vaasankadun ja Itiksen liikkeissä. Juttele ohikulkijoiden kanssa painamalla Y. F7 kytkee puheäänet päälle tai pois.",
-    "Valitse Online tai paina I, niin voit luoda pelihuoneen tai liittyä peliin samassa lähiverkossa. Kuusinumeroisella koodilla samaan peliin pääsee jopa 20 pelaajaa. Kaverit näkyvät pienoiskartalla.",
-    "Testaa mikrofoni huonevalikossa. Kun puhe on käytössä, pidä Q pohjassa puhuaksesi enintään 25 metrin päässä oleville pelaajille.",
-    "Hyppää välilyönnillä. Valitse nyrkit näppäimellä 1 tai pistooli näppäimellä 2 tai 3. Tähtää K-näppäimellä, ammu J-näppäimellä ja lataa R-näppäimellä.",
-    "Allekirjoitetut päivitykset latautuvat yksinpelissä. Tarkista päivitykset painamalla F8. Ota ne käyttöön käynnistämällä peli uudelleen."
+    "Hyppää tai putoa mereen, Kuusijärveen, Bodominjärveen tai Vantaanjokeen ja ui takaisin. Kokeile Pitkänsillan kolmea holvia. Paina E tai välilyöntiä noustaksesi matalalle rannalle. V palauttaa rantaan. Verkossa jokaisesta uimarista jää oma vana.",
+    "Jos auto uppoaa mereen, paina F ja ui ulos. Matkustaja voi painaa F jo veteen pudotessa ja pääsee ulos heti auton hidastuttua. Jos kukaan ei paina F, kaikki nousevat pintaan automaattisesti. Jos ajat mereen kaupunkipyörällä, pyörä jää rantaan ja vuokraus jatkuu.",
+    "Ui Allas Poolissa, pulahda Löylystä mereen tai käy Yrjönkadun uimahallissa. Vaihda uima-asua tai kietoudu pyyhkeeseen painamalla U. Käytä tikkaita tai istu lauteille painamalla E. Lauteilla B vaihtaa kuvakulmaa ja välilyönti heittää löylyä. Avaa uintiohjeet painamalla ensin F1 ja sitten 5.",
+    "Kuuntele ohikulkijoiden keskusteluja ja varoituksia suomeksi. Osa jatkaa matkaa, osa pysähtyy juttelemaan. Auton lähestyessä jalankulkija voi epäröidä, väistää tai hypätä sivuun. Kolaripaikalla joku jähmettyy, toinen huutaa tai juoksee suojaan. Joku voi kiertää pysähtyneen auton ja mennä loukkaantuneen luo.",
+    "Kokeile ajaa Senaatintorilta Tuomiokirkon portaita ylös. Pysähdy kesken nousun, lähde uudestaan liikkeelle tai peruuta alas. Hakaniemensillan eteläpään alta pääsee nyt kulkemaan rantaa pitkin.",
+    "Astu Kirjataloon osoitteesta Pohjoisesplanadi 39 tai Keskuskatu 1. Tutustu kirjakauppaan, nouse yläkertaan Café Aaltoon ja tilaa tiskiltä.",
+    "Aja Pasilan läpi Veturitietä. Pyöräile Itäväylän alitse Herttoniemessä tai kokeile Pihlajamäentien ja Yhdyskunnantien korjattuja alikulkuja. Pyörätiet ja jalkakäytävät jatkuvat siltojen alla.",
+    "Kävele Kurvista Vaasanpuistikkoon. Kokeile metron sisäänkäyntejä katutasossa ja seuraa, miten ihmiset hakeutuvat suojaan Helsinginkadun ja Hämeentien pysäkeillä.",
+    "Nouse pysähtyneeseen autoon F-näppäimellä ja vaihda kuljettajan näkymään B-näppäimellä. Ohjaamo, peilit ja ratti valmistellaan aiemmin. Ultra-tilan tarkkuus, tehosteet ja kuvataajuusasetukset säilyvät ennallaan.",
+    "Kampin ja Otaniemen A Blocin näyteikkunat latautuvat valmiista malleista. Korjasimme Macissa ilmenneen kaatumisen, joka saattoi sattua liikekylttien latautuessa tai pikamatkan aikana.",
+    "Katso, miten jalankulkijat liikuttavat käsiään, pitelevät puhelinta tai kuppia ja kantavat reppua. Hiukset ja kaulukset seuraavat tarkemmin hartioiden liikettä.",
+    "Tarkista päivitykset F8-näppäimellä. Käynnistä peli uudelleen latauksen jälkeen. Uusin Macin ZIP-paketti sisältää myös valmiiksi käännetyt grafiikkaohjelmat. Käyttäkää lähiverkkopelissä samaa peliversiota kaikilla Maceilla."
   ],
   "macOSSigned": true,
   "macOSNotarized": true,
@@ -33,31 +37,9 @@
     {
       "platform": "macos",
       "name": "GTA26-Helsinki-macOS.zip",
-      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.519/GTA26-Helsinki-macOS.zip",
-      "bytes": 1996518404,
-      "sha256": "6172e270857fc9fd0de37ad6d8a17e822ce4bc3910b1ded77e71f3b1a92ede1d"
+      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.861/GTA26-Helsinki-macOS.zip",
+      "bytes": 2070822795,
+      "sha256": "dd39e75e3c052e36fbb4df501fdf91f675a30870c8971dcb04acb787f095c0d1"
     }
-  ],
-  "patch": {
-    "version": "1.1.575",
-    "from": "1.1.519",
-    "released": "2026-12-20",
-    "bytes": 23550436,
-    "notes": [
-      "Press F beside a stopped car to get in, then B for the driver’s view. The game prepares steering wheels, cabin trim and bike poses ahead of time. Cracked glass and damaged lights use the same contact points with fewer pauses.",
-      "When a local connection drops during a shared drive, your seat stays visible while the room holds it. A hollow map marker shows the reserved seat. The passenger’s view eases back into motion after a short interruption.",
-      "Walk the Wrede passage between Mikonkatu and Pohjoisesplanadi. Look for the curved entrance to Svenska Teatern and the stepped granite walls below Uspenski Cathedral.",
-      "Talk to people with Y to see the revised eyes, eyelids, mouths and hairlines. The first launch after this update can take longer while your Mac prepares new graphics.",
-      "Street tiles and tram drivers take less work to load. Full-screen menus pause the hidden 3D view. Your display resolution, graphics settings and frame rate limit stay the same.",
-      "Get the signed update during solo play. Press F8 to check progress and restart to apply it. Everyone in a local room should use the same update."
-    ],
-    "notesFi": [
-      "Nouse pysähtyneeseen autoon F-näppäimellä ja vaihda kuljettajan näkymään B-näppäimellä. Ratti, matkustamon yksityiskohdat ja pyöräilyasennot valmistellaan etukäteen. Lasin ja valojen rikkoutuminen aiheuttaa vähemmän nykäyksiä.",
-      "Jos yhteys katkeaa yhteisellä ajomatkalla, matkustaja pysyy näkyvissä paikkavarauksen ajan. Kartalla varattu paikka näkyy onttona merkkinä. Lyhyen katkon jälkeen matkustajan näkymä palaa pehmeästi liikkeeseen.",
-      "Kävele Wreden käytävää Mikonkadulta Pohjoisesplanadille. Etsi Svenska Teaternin kaareva sisäänkäynti ja Uspenskin katedraalin alapuoliset porrastetut graniittimuurit.",
-      "Puhu vastaantulijoille Y-näppäimellä. Hahmojen silmiä, silmäluomia, suita ja hiusrajoja on tarkennettu. Ensimmäinen käynnistys päivityksen jälkeen voi kestää tavallista kauemmin, kun Mac valmistelee uutta grafiikkaa.",
-      "Kaupunkialueiden ja raitiovaununkuljettajien lataaminen on kevyempää. Koko näytön valikko pysäyttää taustalle jäävän 3D-näkymän piirron. Näytön tarkkuus, grafiikka-asetukset ja kuvataajuusraja säilyvät ennallaan.",
-      "Allekirjoitettu päivitys latautuu yksinpelissä. Tarkista latauksen tila F8-näppäimellä ja käynnistä peli uudelleen. Kaikilla saman pelihuoneen pelaajilla kannattaa olla sama versio."
-    ]
-  }
+  ]
 }
