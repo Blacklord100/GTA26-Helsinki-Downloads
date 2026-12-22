@@ -1,23 +1,23 @@
 {
   "title": "GTA26-Helsinki",
-  "version": "1.1.947",
-  "revision": "0ecd8402ca5f67d34bdbd5c3cc7acc5e52425fde",
-  "released": "2026-12-21",
+  "version": "1.1.982",
+  "revision": "4e2e6ae00455d7684be751b6da8e8546318f4676",
+  "released": "2026-12-22",
   "notes": [
-    "Walk into the water at 62 beaches around Helsinki, Espoo and Vantaa. Climb out at a low jetty or use a ladder at Matinkylä, Oittaa or Kuusijärvi. If a car or bike sinks in a lake, swim back to shore.",
-    "At Matinkylä, press E at the green or pink changing room to use your wristband. U switches swimwear or selects a towel. Press E at either door after the dip to put your street clothes back on. Friends in the room see the change.",
-    "Look for bathers taking a dip, friends reacting to sauna steam and walkers signalling when they want space. Swimming, seated poses, wet hair and shoulder movements have been revised.",
-    "Explore the changing huts on Pihlajasaari, steps down to the cove on Kuninkaansaari, and wooded shores at Kallahdenniemi and Siikajärvi. Arriving on foot at either island no longer summons a car.",
-    "Drive the upper and lower roads at Ratapihantie and through the Vihdintie tunnels. The new road surfaces also cover Kivihaka, Tupasaarentie and Pihlajamäentie.",
-    "The full Mac download includes precompiled glass materials to reduce pauses on the first visit to the harbour. The patch also improves walking and swimming accuracy far from the city centre."
+    "Choose Solo Free Roam to explore Helsinki on your own. No room or mission is required. Campaign is marked Coming soon.",
+    "Use Tab to find a destination and P to clear the pin. The minimap follows you on foot, on a bike and in the car.",
+    "Free roam remembers your location, wallet and route in a separate save. Your previous campaign save stays intact.",
+    "Look for the gentler slope at Westend beach and the restored shore at Siikajärvi. Cars and bicycles cross the Kehä I interchange at Tuusulanväylä more smoothly.",
+    "Choose Online to play with up to 20 people on the same local network. Everyone in the room should use the same build.",
+    "Press F8 to check for updates. Restart the game to apply a downloaded update."
   ],
   "notesFi": [
-    "Kahlaa veteen 62 uimarannalla Helsingissä, Espoossa ja Vantaalla. Nouse vedestä matalalle laiturille tai käytä uimaportaita Matinkylässä, Oittaalla tai Kuusijärvellä. Jos auto tai pyörä uppoaa järveen, voit uida rantaan.",
-    "Näytä ranneketta painamalla E Matinkylän vihreän tai vaaleanpunaisen pukuhuoneen ovella. Vaihda uima-asua tai valitse pyyhe U-näppäimellä. Saat omat vaatteet takaisin painamalla E kummalla tahansa ovella. Myös muut pelaajat näkevät asun vaihdon.",
-    "Rannalla käydään uimassa, saunassa reagoidaan löylyyn ja ohikulkijat voivat viittoa haluavansa olla rauhassa. Uimaliikkeitä, istuma-asentoja, märkiä hiuksia ja hartioiden liikettä on tarkennettu.",
-    "Tutustu Pihlajasaaren uimakoppeihin, Kuninkaansaaren poukamaan johtaviin portaisiin sekä Kallahdenniemen ja Siikajärven rantametsiin. Auto ei enää ilmesty viereesi, kun saavut jompaankumpaan saareen jalan.",
-    "Aja Ratapihantien risteyksen molemmilla tasoilla ja Vihdintien tunneleissa. Tienpintoja on korjattu myös Kivihaassa, Tupasaarentiellä ja Pihlajamäentiellä.",
-    "Mac-pelin täysversiossa lasipintojen varjostimet on käännetty valmiiksi, mikä vähentää nykimistä ensimmäisellä satamakäynnillä. Myös päivitys tarkentaa kävelyä ja uintia kaukana keskustasta."
+    "Valitse Solo Free Roam, niin voit tutkia Helsinkiä yksin ilman pelihuonetta tai tehtäviä. Kampanja tulee myöhemmin.",
+    "Avaa kartta Tab-näppäimellä ja valitse määränpää. Poista merkki P-näppäimellä. Pienoiskartta seuraa mukana kävellessä, pyöräillessä ja autoillessa.",
+    "Vapaa peli tallentaa sijaintisi, rahasi ja reittisi erikseen. Aiempi kampanjatallennuksesi säilyy ennallaan.",
+    "Westendin uimarannan rinne on nyt loivempi, ja Siikajärven rantaviivaa on korjattu. Kehä I:n ja Tuusulanväylän liittymässä kulku on sujuvampaa sekä autolla että pyörällä.",
+    "Valitse Online, jos haluat pelata samassa lähiverkossa muiden kanssa. Huoneeseen mahtuu 20 pelaajaa. Kaikilla tulee olla sama peliversio.",
+    "Tarkista päivitykset F8-näppäimellä. Ota ladattu päivitys käyttöön käynnistämällä peli uudelleen."
   ],
   "macOSSigned": true,
   "macOSNotarized": true,
@@ -25,9 +25,9 @@
     {
       "platform": "macos",
       "name": "GTA26-Helsinki-macOS.zip",
-      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.947/GTA26-Helsinki-macOS.zip",
-      "bytes": 2078418219,
-      "sha256": "3319277fc36f71fdaa438f4060536f1f0806498db5c811034adb88d15dff8d90"
+      "url": "https://github.com/Blacklord100/GTA26-Helsinki-Downloads/releases/download/v1.1.982/GTA26-Helsinki-macOS.zip",
+      "bytes": 2081474247,
+      "sha256": "b9c0bf90b0914eecc2c17552dc364406a0cf3cc28fa07db0378ad66110960ee0"
     }
   ]
 }
